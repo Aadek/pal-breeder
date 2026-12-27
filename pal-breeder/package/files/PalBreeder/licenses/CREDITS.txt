@@ -1,0 +1,14 @@
+Pal Breeder uses other people's work:
+
+PalCalc by Tyler Camp - https://github.com/tylercamp/palcalc
+  The breeding solver and Pal data. MIT licence, see PalCalc-LICENSE.txt.
+UE4SS for Palworld by Okaetsu and the UE4SS team - https://github.com/Okaetsu/RE-UE4SS
+  Loads the mod. Not included here. MIT licence.
+.NET by Microsoft and contributors - https://github.com/dotnet/runtime
+  Runs the breeding helper. MIT licence, see dotnet-LICENSE.txt and dotnet-THIRD-PARTY-NOTICES.txt.
+Newtonsoft.Json by James Newton-King - https://github.com/JamesNK/Newtonsoft.Json
+  MIT licence, see Newtonsoft.Json-LICENSE.txt.
+Serilog and its add-ons - https://github.com/serilog
+  Apache 2.0 licence, see Serilog-LICENSE.txt. Serilog.Exceptions has its own, see Serilog.Exceptions-LICENSE.txt.
+
+Palworld belongs to Pocketpair. This is a fan project, not made or approved by Pocketpair.

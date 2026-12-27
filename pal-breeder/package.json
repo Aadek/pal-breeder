@@ -1,0 +1,6 @@
+{
+  "name": "pal-breeder-tests",
+  "private": true,
+  "scripts": { "test": "node test/run.js && node test/palpedia.js" },
+  "devDependencies": { "fengari": "0.1.5" }
+}

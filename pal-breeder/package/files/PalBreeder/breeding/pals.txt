@@ -1,0 +1,426 @@
+pal	SheepBall	Lamball	/Game/Pal/Texture/PalIcon/Normal/T_SheepBall_icon_normal.T_SheepBall_icon_normal	1	Handiwork:1,Transporting:1,Farming:1
+pal	PinkCat	Cattiva	/Game/Pal/Texture/PalIcon/Normal/T_PinkCat_icon_normal.T_PinkCat_icon_normal	2	Handiwork:1,Gathering:1,Mining:1,Transporting:1
+pal	ChickenPal	Chikipi	/Game/Pal/Texture/PalIcon/Normal/T_ChickenPal_icon_normal.T_ChickenPal_icon_normal	3	Gathering:1,Farming:1
+pal	ChickenPal_Gold	Chikipi	/Game/Pal/Texture/PalIcon/Normal/T_ChickenPal_Gold_icon_normal.T_ChickenPal_Gold_icon_normal	3B	Farming:1
+pal	Carbunclo	Lifmunk	/Game/Pal/Texture/PalIcon/Normal/T_Carbunclo_icon_normal.T_Carbunclo_icon_normal	4	Planting:1,Handiwork:1,Gathering:1,Lumbering:1,MedicineProduction:1
+pal	BluePlatypus	Fuack	/Game/Pal/Texture/PalIcon/Normal/T_BluePlatypus_icon_normal.T_BluePlatypus_icon_normal	5	Watering:1,Handiwork:1,Transporting:1
+pal	BluePlatypus_Fire	Fuack Ignis	/Game/Pal/Texture/PalIcon/Normal/T_BluePlatypus_Fire_icon_normal.T_BluePlatypus_Fire_icon_normal	5B	Kindling:2,Watering:2,Handiwork:1,Transporting:1
+pal	CuteFox	Vixy	/Game/Pal/Texture/PalIcon/Normal/T_CuteFox_icon_normal.T_CuteFox_icon_normal	6	Gathering:1,Farming:1
+pal	FlyingManta	Celaray	/Game/Pal/Texture/PalIcon/Normal/T_FlyingManta_icon_normal.T_FlyingManta_icon_normal	7	Watering:1,Transporting:1
+pal	FlyingManta_Thunder	Celaray Lux	/Game/Pal/Texture/PalIcon/Normal/T_FlyingManta_Thunder_icon_normal.T_FlyingManta_Thunder_icon_normal	7B	Watering:1,GenerateElectricity:2,Transporting:1
+pal	WoolFox	Cremis	/Game/Pal/Texture/PalIcon/Normal/T_WoolFox_icon_normal.T_WoolFox_icon_normal	8	Gathering:1,Farming:2
+pal	KendoFrog	Croajiro	/Game/Pal/Texture/PalIcon/Normal/T_KendoFrog_icon_normal.T_KendoFrog_icon_normal	9	Watering:1,Handiwork:1,Gathering:1,Transporting:1
+pal	KendoFrog_Dark	Croajiro Noct	/Game/Pal/Texture/PalIcon/Normal/T_KendoFrog_Dark_icon_normal.T_KendoFrog_Dark_icon_normal	9B	Watering:1,Handiwork:2,Gathering:1,Transporting:1
+pal	LeafMomonga	Herbil	/Game/Pal/Texture/PalIcon/Normal/T_LeafMomonga_icon_normal.T_LeafMomonga_icon_normal	10	Planting:1,Gathering:1,Transporting:1
+pal	Ganesha	Teafant	/Game/Pal/Texture/PalIcon/Normal/T_Ganesha_icon_normal.T_Ganesha_icon_normal	11	Watering:1
+pal	PlantSlime	Gumoss	/Game/Pal/Texture/PalIcon/Normal/T_PlantSlime_icon_normal.T_PlantSlime_icon_normal	12	Planting:1
+pal	PlantSlime_Flower	Gumoss	/Game/Pal/Texture/PalIcon/Normal/T_PlantSlime_Flower_icon_normal.T_PlantSlime_Flower_icon_normal	12B	Planting:1
+pal	SamuraiDog	Pupperai	/Game/Pal/Texture/PalIcon/Normal/T_SamuraiDog_icon_normal.T_SamuraiDog_icon_normal	13	Gathering:1,Lumbering:1,Transporting:1
+pal	CloverFairy	Clovee	/Game/Pal/Texture/PalIcon/Normal/T_CloverFairy_icon_normal.T_CloverFairy_icon_normal	14	Planting:1,Gathering:1
+pal	Hedgehog	Jolthog	/Game/Pal/Texture/PalIcon/Normal/T_Hedgehog_icon_normal.T_Hedgehog_icon_normal	15	GenerateElectricity:1
+pal	Hedgehog_Ice	Jolthog Cryst	/Game/Pal/Texture/PalIcon/Normal/T_Hedgehog_Ice_icon_normal.T_Hedgehog_Ice_icon_normal	15B	Cooling:1
+pal	NegativeKoala	Depresso	/Game/Pal/Texture/PalIcon/Normal/T_NegativeKoala_icon_normal.T_NegativeKoala_icon_normal	16	Handiwork:1,Mining:1,Transporting:1,Farming:1
+pal	Penguin	Pengullet	/Game/Pal/Texture/PalIcon/Normal/T_Penguin_icon_normal.T_Penguin_icon_normal	17	Watering:1,Handiwork:1,Cooling:1,Transporting:1
+pal	Penguin_Electric	Pengullet Lux	/Game/Pal/Texture/PalIcon/Normal/T_Penguin_Electric_icon_normal.T_Penguin_Electric_icon_normal	17B	Watering:1,GenerateElectricity:2,Handiwork:1,Transporting:1
+pal	CaptainPenguin	Penking	/Game/Pal/Texture/PalIcon/Normal/T_CaptainPenguin_icon_normal.T_CaptainPenguin_icon_normal	18	Watering:2,Handiwork:2,Mining:3,Cooling:2,Transporting:3
+pal	CaptainPenguin_Black	Penking Lux	/Game/Pal/Texture/PalIcon/Normal/T_CaptainPenguin_Black_icon_normal.T_CaptainPenguin_Black_icon_normal	18B	Watering:2,GenerateElectricity:3,Handiwork:2,Mining:3,Transporting:3
+pal	WizardOwl	Hoocrates	/Game/Pal/Texture/PalIcon/Normal/T_WizardOwl_icon_normal.T_WizardOwl_icon_normal	19	Gathering:1
+pal	Alpaca	Melpaca	/Game/Pal/Texture/PalIcon/Normal/T_Alpaca_icon_normal.T_Alpaca_icon_normal	20	Farming:2
+pal	KingAlpaca	Kingpaca	/Game/Pal/Texture/PalIcon/Normal/T_KingAlpaca_icon_normal.T_KingAlpaca_icon_normal	21	Gathering:2
+pal	KingAlpaca_Ice	Kingpaca Cryst	/Game/Pal/Texture/PalIcon/Normal/T_KingAlpaca_Ice_icon_normal.T_KingAlpaca_Ice_icon_normal	21B	Gathering:2,Cooling:4
+pal	DreamDemon	Daedream	/Game/Pal/Texture/PalIcon/Normal/T_DreamDemon_icon_normal.T_DreamDemon_icon_normal	22	Handiwork:1,Gathering:1,Transporting:1
+pal	Monkey	Tanzee	/Game/Pal/Texture/PalIcon/Normal/T_Monkey_icon_normal.T_Monkey_icon_normal	23	Planting:1,Handiwork:1,Gathering:1,Lumbering:1,Transporting:1
+pal	Monkey_Fire	Tanzee Ignis	/Game/Pal/Texture/PalIcon/Normal/T_Monkey_Fire_icon_normal.T_Monkey_Fire_icon_normal	23B	Kindling:1,Handiwork:1,Lumbering:1,Transporting:1
+pal	NightFox	Nox	/Game/Pal/Texture/PalIcon/Normal/T_NightFox_icon_normal.T_NightFox_icon_normal	24	Gathering:1
+pal	LavaGirl	Flambelle	/Game/Pal/Texture/PalIcon/Normal/T_LavaGirl_icon_normal.T_LavaGirl_icon_normal	25	Kindling:1,Handiwork:1,Transporting:1,Farming:1
+pal	FlameBambi	Rooby	/Game/Pal/Texture/PalIcon/Normal/T_FlameBambi_icon_normal.T_FlameBambi_icon_normal	26	Kindling:1,Farming:1
+pal	Bastet	Mau	/Game/Pal/Texture/PalIcon/Normal/T_Bastet_icon_normal.T_Bastet_icon_normal	27	Gathering:1,Farming:1
+pal	Bastet_Ice	Mau Cryst	/Game/Pal/Texture/PalIcon/Normal/T_Bastet_Ice_icon_normal.T_Bastet_Ice_icon_normal	27B	Cooling:1,Farming:1
+pal	Boar	Rushoar	/Game/Pal/Texture/PalIcon/Normal/T_Boar_icon_normal.T_Boar_icon_normal	28	Mining:1
+pal	Kitsunebi	Foxparks	/Game/Pal/Texture/PalIcon/Normal/T_Kitsunebi_icon_normal.T_Kitsunebi_icon_normal	29	Kindling:1
+pal	Kitsunebi_Ice	Foxparks Cryst	/Game/Pal/Texture/PalIcon/Normal/T_Kitsunebi_Ice_icon_normal.T_Kitsunebi_Ice_icon_normal	29B	Cooling:2
+pal	NegativeOctopus	Killamari	/Game/Pal/Texture/PalIcon/Normal/T_NegativeOctopus_icon_normal.T_NegativeOctopus_icon_normal	30	Watering:1,Gathering:1,Transporting:2
+pal	NegativeOctopus_Neutral	Killamari Primo	/Game/Pal/Texture/PalIcon/Normal/T_NegativeOctopus_Neutral_icon_normal.T_NegativeOctopus_Neutral_icon_normal	30B	Watering:1,Gathering:1,Transporting:2
+pal	CuteMole	Fuddler	/Game/Pal/Texture/PalIcon/Normal/T_CuteMole_icon_normal.T_CuteMole_icon_normal	31	Handiwork:1,Mining:1,Transporting:1
+pal	Deer	Eikthyrdeer	/Game/Pal/Texture/PalIcon/Normal/T_Deer_icon_normal.T_Deer_icon_normal	32	Lumbering:2
+pal	Deer_Ground	Eikthyrdeer Terra	/Game/Pal/Texture/PalIcon/Normal/T_Deer_Ground_icon_normal.T_Deer_Ground_icon_normal	32B	Lumbering:2
+pal	Garm	Direhowl	/Game/Pal/Texture/PalIcon/Normal/T_Garm_icon_normal.T_Garm_icon_normal	33	Gathering:1
+pal	BerryGoat	Caprity	/Game/Pal/Texture/PalIcon/Normal/T_BerryGoat_icon_normal.T_BerryGoat_icon_normal	34	Planting:2,Farming:1
+pal	BerryGoat_Dark	Caprity Noct	/Game/Pal/Texture/PalIcon/Normal/T_BerryGoat_Dark_icon_normal.T_BerryGoat_Dark_icon_normal	34B	Planting:2,Farming:1
+pal	MopBaby	Swee	/Game/Pal/Texture/PalIcon/Normal/T_MopBaby_icon_normal.T_MopBaby_icon_normal	35	Gathering:1,Cooling:1
+pal	MopKing	Sweepa	/Game/Pal/Texture/PalIcon/Normal/T_MopKing_icon_normal.T_MopKing_icon_normal	36	Gathering:2,Cooling:3
+pal	TentacleTurtle	Turtacle	/Game/Pal/Texture/PalIcon/Normal/T_TentacleTurtle_icon_normal.T_TentacleTurtle_icon_normal	37	Watering:2,Mining:1,Transporting:1
+pal	TentacleTurtle_Ground	Turtacle Terra	/Game/Pal/Texture/PalIcon/Normal/T_TentacleTurtle_Ground_icon_normal.T_TentacleTurtle_Ground_icon_normal	37B	Watering:2,Mining:3,Transporting:1
+pal	WindChimes	Hangyu	/Game/Pal/Texture/PalIcon/Normal/T_WindChimes_icon_normal.T_WindChimes_icon_normal	38	Handiwork:1,Gathering:1,Transporting:2
+pal	WindChimes_Ice	Hangyu Cryst	/Game/Pal/Texture/PalIcon/Normal/T_WindChimes_Ice_icon_normal.T_WindChimes_Ice_icon_normal	38B	Handiwork:3,Gathering:2,Cooling:2,Transporting:3
+pal	SweetsSheep	Woolipop	/Game/Pal/Texture/PalIcon/Normal/T_SweetsSheep_icon_normal.T_SweetsSheep_icon_normal	39	Farming:1
+pal	SweetsSheep_Ground	Woolipop Terra	/Game/Pal/Texture/PalIcon/Normal/T_SweetsSheep_Ground_icon_normal.T_SweetsSheep_Ground_icon_normal	39B	Farming:1
+pal	CowPal	Mozzarina	/Game/Pal/Texture/PalIcon/Normal/T_CowPal_icon_normal.T_CowPal_icon_normal	40	Farming:2
+pal	BlueDragon	Azurobe	/Game/Pal/Texture/PalIcon/Normal/T_BlueDragon_icon_normal.T_BlueDragon_icon_normal	41	Watering:4
+pal	BlueDragon_Ice	Azurobe Cryst	/Game/Pal/Texture/PalIcon/Normal/T_BlueDragon_Ice_icon_normal.T_BlueDragon_Ice_icon_normal	41B	Cooling:4
+pal	ElecCat	Sparkit	/Game/Pal/Texture/PalIcon/Normal/T_ElecCat_icon_normal.T_ElecCat_icon_normal	42	GenerateElectricity:1,Handiwork:1,Transporting:1,Farming:1
+pal	Kelpie	Kelpsea	/Game/Pal/Texture/PalIcon/Normal/T_Kelpie_icon_normal.T_Kelpie_icon_normal	43	Watering:1,Farming:1
+pal	Kelpie_Fire	Kelpsea Ignis	/Game/Pal/Texture/PalIcon/Normal/T_Kelpie_Fire_icon_normal.T_Kelpie_Fire_icon_normal	43B	Kindling:1,Farming:1
+pal	PinkRabbit	Ribbuny	/Game/Pal/Texture/PalIcon/Normal/T_PinkRabbit_icon_normal.T_PinkRabbit_icon_normal	44	Handiwork:1,Gathering:1,Transporting:1
+pal	PinkRabbit_Grass	Ribbuny Botan	/Game/Pal/Texture/PalIcon/Normal/T_PinkRabbit_Grass_icon_normal.T_PinkRabbit_Grass_icon_normal	44B	Planting:2,Handiwork:2,Gathering:2,Transporting:1
+pal	JellyfishFairy	Jelliette	/Game/Pal/Texture/PalIcon/Normal/T_JellyfishFairy_icon_normal.T_JellyfishFairy_icon_normal	45	Watering:2,Handiwork:1,Transporting:1
+pal	JellyfishGhost	Jellroy	/Game/Pal/Texture/PalIcon/Normal/T_JellyfishGhost_icon_normal.T_JellyfishGhost_icon_normal	46	Watering:2,Handiwork:1,MedicineProduction:1,Transporting:1
+pal	ClioneTwins	Amione	/Game/Pal/Texture/PalIcon/Normal/T_ClioneTwins_icon_normal.T_ClioneTwins_icon_normal	47	Watering:1,Handiwork:2,Transporting:1
+pal	OctopusGirl	Gloopie	/Game/Pal/Texture/PalIcon/Normal/T_OctopusGirl_icon_normal.T_OctopusGirl_icon_normal	48	Watering:2,Handiwork:2,Transporting:2
+pal	OctopusGirl_Neutral	Gloopie Primo	/Game/Pal/Texture/PalIcon/Normal/T_OctopusGirl_Neutral_icon_normal.T_OctopusGirl_Neutral_icon_normal	48B	Watering:2,Handiwork:2,Transporting:2
+pal	Eagle	Galeclaw	/Game/Pal/Texture/PalIcon/Normal/T_Eagle_icon_normal.T_Eagle_icon_normal	49	Gathering:2
+pal	GhostBlackCat	Wispaw	/Game/Pal/Texture/PalIcon/Normal/T_GhostBlackCat_icon_normal.T_GhostBlackCat_icon_normal	50	Handiwork:2,Lumbering:1,MedicineProduction:1,Transporting:1
+pal	HawkBird	Nitewing	/Game/Pal/Texture/PalIcon/Normal/T_HawkBird_icon_normal.T_HawkBird_icon_normal	51	Gathering:2
+pal	CatBat	Tombat	/Game/Pal/Texture/PalIcon/Normal/T_CatBat_icon_normal.T_CatBat_icon_normal	52	Gathering:2,Mining:3,Transporting:2
+pal	ColorfulBird	Tocotoco	/Game/Pal/Texture/PalIcon/Normal/T_ColorfulBird_icon_normal.T_ColorfulBird_icon_normal	53	Gathering:1
+pal	Kirin	Univolt	/Game/Pal/Texture/PalIcon/Normal/T_Kirin_icon_normal.T_Kirin_icon_normal	54	GenerateElectricity:3,Lumbering:1
+pal	Kirin_Ice	Univolt Cryst	/Game/Pal/Texture/PalIcon/Normal/T_Kirin_Ice_icon_normal.T_Kirin_Ice_icon_normal	54B	Lumbering:3,Cooling:6
+pal	SharkKid	Gobfin	/Game/Pal/Texture/PalIcon/Normal/T_SharkKid_icon_normal.T_SharkKid_icon_normal	55	Watering:2,Handiwork:2,Transporting:1
+pal	SharkKid_Fire	Gobfin Ignis	/Game/Pal/Texture/PalIcon/Normal/T_SharkKid_Fire_icon_normal.T_SharkKid_Fire_icon_normal	55B	Kindling:2,Handiwork:2,Transporting:1
+pal	Werewolf	Loupmoon	/Game/Pal/Texture/PalIcon/Normal/T_Werewolf_icon_normal.T_Werewolf_icon_normal	56	Handiwork:2
+pal	Werewolf_Ice	Loupmoon Cryst	/Game/Pal/Texture/PalIcon/Normal/T_Werewolf_Ice_icon_normal.T_Werewolf_Ice_icon_normal	56B	Handiwork:4,Cooling:4
+pal	DarkCrow	Cawgnito	/Game/Pal/Texture/PalIcon/Normal/T_DarkCrow_icon_normal.T_DarkCrow_icon_normal	57	Lumbering:2,Farming:1
+pal	FlameBuffalo	Arsox	/Game/Pal/Texture/PalIcon/Normal/T_FlameBuffalo_icon_normal.T_FlameBuffalo_icon_normal	58	Kindling:3,Lumbering:2
+pal	FluffyBird	Muffly	/Game/Pal/Texture/PalIcon/Normal/T_FluffyBird_icon_normal.T_FluffyBird_icon_normal	59	Cooling:2,Transporting:1
+pal	LittleBriarRose	Bristla	/Game/Pal/Texture/PalIcon/Normal/T_LittleBriarRose_icon_normal.T_LittleBriarRose_icon_normal	60	Planting:2,Handiwork:2,Gathering:2,MedicineProduction:2,Transporting:1
+pal	CuteButterfly	Cinnamoth	/Game/Pal/Texture/PalIcon/Normal/T_CuteButterfly_icon_normal.T_CuteButterfly_icon_normal	61	Planting:2,Gathering:2,MedicineProduction:2
+pal	ElecPomeranian	Puffolt	/Game/Pal/Texture/PalIcon/Normal/T_ElecPomeranian_icon_normal.T_ElecPomeranian_icon_normal	62	GenerateElectricity:2,Transporting:1
+pal	FairyDragon	Elphidran	/Game/Pal/Texture/PalIcon/Normal/T_FairyDragon_icon_normal.T_FairyDragon_icon_normal	63	Lumbering:3
+pal	FairyDragon_Water	Elphidran Aqua	/Game/Pal/Texture/PalIcon/Normal/T_FairyDragon_Water_icon_normal.T_FairyDragon_Water_icon_normal	63B	Watering:4,Lumbering:3
+pal	BirdDragon	Vanwyrm	/Game/Pal/Texture/PalIcon/Normal/T_BirdDragon_icon_normal.T_BirdDragon_icon_normal	64	Kindling:2,Transporting:3
+pal	BirdDragon_Ice	Vanwyrm Cryst	/Game/Pal/Texture/PalIcon/Normal/T_BirdDragon_Ice_icon_normal.T_BirdDragon_Ice_icon_normal	64B	Cooling:2,Transporting:3
+pal	CatVampire	Felbat	/Game/Pal/Texture/PalIcon/Normal/T_CatVampire_icon_normal.T_CatVampire_icon_normal	65	MedicineProduction:3
+pal	VioletFairy	Vaelet	/Game/Pal/Texture/PalIcon/Normal/T_VioletFairy_icon_normal.T_VioletFairy_icon_normal	66	Planting:3,Handiwork:3,Gathering:3,MedicineProduction:3,Transporting:2,Farming:2
+pal	SoldierBee	Beegarde	/Game/Pal/Texture/PalIcon/Normal/T_SoldierBee_icon_normal.T_SoldierBee_icon_normal	67	Planting:2,Handiwork:2,Gathering:3,Lumbering:2,MedicineProduction:2,Transporting:2,Farming:3
+pal	QueenBee	Elizabee	/Game/Pal/Texture/PalIcon/Normal/T_QueenBee_icon_normal.T_QueenBee_icon_normal	68	Planting:4,Handiwork:4,Gathering:4,Lumbering:3,MedicineProduction:4
+pal	PinkLizard	Lovander	/Game/Pal/Texture/PalIcon/Normal/T_PinkLizard_icon_normal.T_PinkLizard_icon_normal	69	Handiwork:3,Mining:2,MedicineProduction:3,Transporting:2
+pal	NaughtyCat	Grintale	/Game/Pal/Texture/PalIcon/Normal/T_NaughtyCat_icon_normal.T_NaughtyCat_icon_normal	70	Gathering:3
+pal	PurpleSpider	Tarantriss	/Game/Pal/Texture/PalIcon/Normal/T_PurpleSpider_icon_normal.T_PurpleSpider_icon_normal	71	Handiwork:3,Gathering:3,MedicineProduction:2,Transporting:2
+pal	IceSeal	Polapup	/Game/Pal/Texture/PalIcon/Normal/T_IceSeal_icon_normal.T_IceSeal_icon_normal	72	Watering:3,Cooling:4
+pal	IceSeal_Ground	Polapup Terra	/Game/Pal/Texture/PalIcon/Normal/T_IceSeal_Ground_icon_normal.T_IceSeal_Ground_icon_normal	72B	Mining:4,Cooling:4
+pal	LizardMan	Leezpunk	/Game/Pal/Texture/PalIcon/Normal/T_LizardMan_icon_normal.T_LizardMan_icon_normal	73	Handiwork:2,Gathering:1,Transporting:1
+pal	LizardMan_Fire	Leezpunk Ignis	/Game/Pal/Texture/PalIcon/Normal/T_LizardMan_Fire_icon_normal.T_LizardMan_Fire_icon_normal	73B	Kindling:2,Handiwork:2,Gathering:1,Transporting:1
+pal	Gorilla	Gorirat	/Game/Pal/Texture/PalIcon/Normal/T_Gorilla_icon_normal.T_Gorilla_icon_normal	74	Handiwork:2,Lumbering:3,Transporting:3
+pal	Gorilla_Ground	Gorirat Terra	/Game/Pal/Texture/PalIcon/Normal/T_Gorilla_Ground_icon_normal.T_Gorilla_Ground_icon_normal	74B	Handiwork:2,Mining:3,Transporting:3
+pal	Serpent	Surfent	/Game/Pal/Texture/PalIcon/Normal/T_Serpent_icon_normal.T_Serpent_icon_normal	75	Watering:3,Farming:2
+pal	Serpent_Ground	Surfent Terra	/Game/Pal/Texture/PalIcon/Normal/T_Serpent_Ground_icon_normal.T_Serpent_Ground_icon_normal	75B	Gathering:3
+pal	RobinHood	Robinquill	/Game/Pal/Texture/PalIcon/Normal/T_RobinHood_icon_normal.T_RobinHood_icon_normal	76	Planting:2,Handiwork:3,Gathering:3,Lumbering:2,MedicineProduction:1,Transporting:2
+pal	RobinHood_Ground	Robinquill Terra	/Game/Pal/Texture/PalIcon/Normal/T_RobinHood_Ground_icon_normal.T_RobinHood_Ground_icon_normal	76B	Handiwork:3,Gathering:3,Lumbering:2,MedicineProduction:2,Transporting:2
+pal	FlowerRabbit	Flopie	/Game/Pal/Texture/PalIcon/Normal/T_FlowerRabbit_icon_normal.T_FlowerRabbit_icon_normal	77	Planting:2,Handiwork:2,Gathering:2,MedicineProduction:1,Transporting:1
+pal	FoxMage	Wixen	/Game/Pal/Texture/PalIcon/Normal/T_FoxMage_icon_normal.T_FoxMage_icon_normal	78	Kindling:3,Handiwork:3,Transporting:2
+pal	FoxMage_Dark	Wixen Noct	/Game/Pal/Texture/PalIcon/Normal/T_FoxMage_Dark_icon_normal.T_FoxMage_Dark_icon_normal	78B	Kindling:4,Handiwork:4,Transporting:2
+pal	CatMage	Katress	/Game/Pal/Texture/PalIcon/Normal/T_CatMage_icon_normal.T_CatMage_icon_normal	79	Handiwork:3,MedicineProduction:3,Transporting:2
+pal	CatMage_Fire	Katress Ignis	/Game/Pal/Texture/PalIcon/Normal/T_CatMage_Fire_icon_normal.T_CatMage_Fire_icon_normal	79B	Kindling:3,Handiwork:3,MedicineProduction:3,Transporting:2
+pal	HadesBird	Helzephyr	/Game/Pal/Texture/PalIcon/Normal/T_HadesBird_icon_normal.T_HadesBird_icon_normal	80	Transporting:4
+pal	HadesBird_Electric	Helzephyr Lux	/Game/Pal/Texture/PalIcon/Normal/T_HadesBird_Electric_icon_normal.T_HadesBird_Electric_icon_normal	80B	GenerateElectricity:4,Transporting:5
+pal	GrassMinotaur	Elgrove	/Game/Pal/Texture/PalIcon/Normal/T_GrassMinotaur_icon_normal.T_GrassMinotaur_icon_normal	81	Planting:3,Gathering:2,Lumbering:3,Mining:2,Transporting:3
+pal	GrassMinotaur_Ice	Elgrove Cryst	/Game/Pal/Texture/PalIcon/Normal/T_GrassMinotaur_Ice_icon_normal.T_GrassMinotaur_Ice_icon_normal	81B	Lumbering:3,Mining:3,Cooling:5,Transporting:3
+pal	Mutant	Lunaris	/Game/Pal/Texture/PalIcon/Normal/T_Mutant_icon_normal.T_Mutant_icon_normal	82	Handiwork:4,Gathering:2,Transporting:2
+pal	FengyunDeeper	Fenglope	/Game/Pal/Texture/PalIcon/Normal/T_FengyunDeeper_icon_normal.T_FengyunDeeper_icon_normal	83	Lumbering:3
+pal	FengyunDeeper_Electric	Fenglope Lux	/Game/Pal/Texture/PalIcon/Normal/T_FengyunDeeper_Electric_icon_normal.T_FengyunDeeper_Electric_icon_normal	83B	GenerateElectricity:5,Lumbering:4
+pal	FlowerDinosaur	Dinossom	/Game/Pal/Texture/PalIcon/Normal/T_FlowerDinosaur_icon_normal.T_FlowerDinosaur_icon_normal	84	Planting:3,Lumbering:3
+pal	FlowerDinosaur_Electric	Dinossom Lux	/Game/Pal/Texture/PalIcon/Normal/T_FlowerDinosaur_Electric_icon_normal.T_FlowerDinosaur_Electric_icon_normal	84B	GenerateElectricity:3,Lumbering:4
+pal	Ronin	Bushi	/Game/Pal/Texture/PalIcon/Normal/T_Ronin_icon_normal.T_Ronin_icon_normal	85	Kindling:2,Handiwork:2,Gathering:1,Lumbering:3,Transporting:2
+pal	Ronin_Dark	Bushi Noct	/Game/Pal/Texture/PalIcon/Normal/T_Ronin_Dark_icon_normal.T_Ronin_Dark_icon_normal	85B	Kindling:2,Handiwork:2,Gathering:1,Lumbering:5,Transporting:2
+pal	IceCrocodile	Munchill	/Game/Pal/Texture/PalIcon/Normal/T_IceCrocodile_icon_normal.T_IceCrocodile_icon_normal	86	Watering:2,Cooling:3,Transporting:1
+pal	GrassMammoth	Mammorest	/Game/Pal/Texture/PalIcon/Normal/T_GrassMammoth_icon_normal.T_GrassMammoth_icon_normal	87	Planting:4,Lumbering:4,Mining:4
+pal	GrassMammoth_Ice	Mammorest Cryst	/Game/Pal/Texture/PalIcon/Normal/T_GrassMammoth_Ice_icon_normal.T_GrassMammoth_Ice_icon_normal	87B	Lumbering:5,Mining:4,Cooling:5
+pal	StuffedShark	Finsider	/Game/Pal/Texture/PalIcon/Normal/T_StuffedShark_icon_normal.T_StuffedShark_icon_normal	88	Watering:2,Transporting:1
+pal	StuffedShark_Fire	Finsider Ignis	/Game/Pal/Texture/PalIcon/Normal/T_StuffedShark_Fire_icon_normal.T_StuffedShark_Fire_icon_normal	88B	Kindling:2,Watering:2,Transporting:1
+pal	FlowerDoll	Petallia	/Game/Pal/Texture/PalIcon/Normal/T_FlowerDoll_icon_normal.T_FlowerDoll_icon_normal	89	Planting:4,Handiwork:3,Gathering:3,MedicineProduction:4,Transporting:2
+pal	FlowerDoll_Fire	Petallia Ignis	/Game/Pal/Texture/PalIcon/Normal/T_FlowerDoll_Fire_icon_normal.T_FlowerDoll_Fire_icon_normal	89B	Kindling:4,Handiwork:3,Gathering:3,MedicineProduction:4,Transporting:2
+pal	PandaGirl	Leafan	/Game/Pal/Texture/PalIcon/Normal/T_PandaGirl_icon_normal.T_PandaGirl_icon_normal	90	Planting:3,Handiwork:3,Gathering:3,Transporting:2
+pal	Baphomet	Incineram	/Game/Pal/Texture/PalIcon/Normal/T_Baphomet_icon_normal.T_Baphomet_icon_normal	91	Kindling:3,Handiwork:2,Mining:3,Transporting:2
+pal	Baphomet_Dark	Incineram Noct	/Game/Pal/Texture/PalIcon/Normal/T_Baphomet_Dark_icon_normal.T_Baphomet_Dark_icon_normal	91B	Handiwork:3,Mining:4,Transporting:3
+pal	RaijinDaughter	Dazzi	/Game/Pal/Texture/PalIcon/Normal/T_RaijinDaughter_icon_normal.T_RaijinDaughter_icon_normal	92	GenerateElectricity:3,Handiwork:2,Transporting:2
+pal	RaijinDaughter_Water	Dazzi Noct	/Game/Pal/Texture/PalIcon/Normal/T_RaijinDaughter_Water_icon_normal.T_RaijinDaughter_Water_icon_normal	92B	GenerateElectricity:1,Handiwork:1,MedicineProduction:1,Transporting:2
+pal	FireKirin	Pyrin	/Game/Pal/Texture/PalIcon/Normal/T_FireKirin_icon_normal.T_FireKirin_icon_normal	93	Kindling:4,Lumbering:2
+pal	FireKirin_Dark	Pyrin Noct	/Game/Pal/Texture/PalIcon/Normal/T_FireKirin_Dark_icon_normal.T_FireKirin_Dark_icon_normal	93B	Kindling:4,Lumbering:3
+pal	LazyDragon	Relaxaurus	/Game/Pal/Texture/PalIcon/Normal/T_LazyDragon_icon_normal.T_LazyDragon_icon_normal	94	Watering:3,Transporting:3
+pal	LazyDragon_Electric	Relaxaurus Lux	/Game/Pal/Texture/PalIcon/Normal/T_LazyDragon_Electric_icon_normal.T_LazyDragon_Electric_icon_normal	94B	GenerateElectricity:4,Transporting:3
+pal	IceFox	Foxcicle	/Game/Pal/Texture/PalIcon/Normal/T_IceFox_icon_normal.T_IceFox_icon_normal	95	Cooling:4,Farming:3
+pal	ThunderBird	Beakon	/Game/Pal/Texture/PalIcon/Normal/T_ThunderBird_icon_normal.T_ThunderBird_icon_normal	96	GenerateElectricity:4,Gathering:2,Transporting:5
+pal	ThunderBird_Ice	Beakon Cryst	/Game/Pal/Texture/PalIcon/Normal/T_ThunderBird_Ice_icon_normal.T_ThunderBird_Ice_icon_normal	96B	Gathering:2,Cooling:5,Transporting:5
+pal	GhostAnglerfish	Ghangler	/Game/Pal/Texture/PalIcon/Normal/T_GhostAnglerfish_icon_normal.T_GhostAnglerfish_icon_normal	97	Watering:5,Transporting:2
+pal	GhostAnglerfish_Fire	Ghangler Ignis	/Game/Pal/Texture/PalIcon/Normal/T_GhostAnglerfish_Fire_icon_normal.T_GhostAnglerfish_Fire_icon_normal	97B	Kindling:5,Watering:5,Transporting:2
+pal	ThunderDog	Rayhound	/Game/Pal/Texture/PalIcon/Normal/T_ThunderDog_icon_normal.T_ThunderDog_icon_normal	98	GenerateElectricity:4
+pal	ThunderDog_Ice	Rayhound Cryst	/Game/Pal/Texture/PalIcon/Normal/T_ThunderDog_Ice_icon_normal.T_ThunderDog_Ice_icon_normal	98B	Cooling:3
+pal	DarkScorpion	Menasting	/Game/Pal/Texture/PalIcon/Normal/T_DarkScorpion_icon_normal.T_DarkScorpion_icon_normal	99	Lumbering:3,Mining:5
+pal	DarkScorpion_Ground	Menasting Terra	/Game/Pal/Texture/PalIcon/Normal/T_DarkScorpion_Ground_icon_normal.T_DarkScorpion_Ground_icon_normal	99B	Lumbering:3,Mining:6
+pal	CactusDoll	Needoll	/Game/Pal/Texture/PalIcon/Normal/T_CactusDoll_icon_normal.T_CactusDoll_icon_normal	100	Planting:3,Gathering:3,Transporting:1
+pal	CactusDoll_Dark	Needoll Noct	/Game/Pal/Texture/PalIcon/Normal/T_CactusDoll_Dark_icon_normal.T_CactusDoll_Dark_icon_normal	100B	Planting:3,Gathering:3,Transporting:1
+pal	IceDeer	Reindrix	/Game/Pal/Texture/PalIcon/Normal/T_IceDeer_icon_normal.T_IceDeer_icon_normal	101	Lumbering:3,Cooling:3
+pal	GrassPanda	Mossanda	/Game/Pal/Texture/PalIcon/Normal/T_GrassPanda_icon_normal.T_GrassPanda_icon_normal	102	Planting:3,Handiwork:2,Lumbering:4,Transporting:4
+pal	GrassPanda_Electric	Mossanda Lux	/Game/Pal/Texture/PalIcon/Normal/T_GrassPanda_Electric_icon_normal.T_GrassPanda_Electric_icon_normal	102B	GenerateElectricity:4,Handiwork:3,Lumbering:4,Transporting:4
+pal	WeaselDragon	Chillet	/Game/Pal/Texture/PalIcon/Normal/T_WeaselDragon_icon_normal.T_WeaselDragon_icon_normal	103	Gathering:1,Cooling:2
+pal	WeaselDragon_Fire	Chillet Ignis	/Game/Pal/Texture/PalIcon/Normal/T_WeaselDragon_Fire_icon_normal.T_WeaselDragon_Fire_icon_normal	103B	Kindling:4,Gathering:3
+pal	RedArmorBird	Ragnahawk	/Game/Pal/Texture/PalIcon/Normal/T_RedArmorBird_icon_normal.T_RedArmorBird_icon_normal	104	Kindling:4,Transporting:5
+pal	VolcanoDragon	Moldron	/Game/Pal/Texture/PalIcon/Normal/T_VolcanoDragon_icon_normal.T_VolcanoDragon_icon_normal	105	Kindling:5,Mining:5
+pal	VolcanoDragon_Ice	Moldron Cryst	/Game/Pal/Texture/PalIcon/Normal/T_VolcanoDragon_Ice_icon_normal.T_VolcanoDragon_Ice_icon_normal	105B	Mining:5,Cooling:5
+pal	TropicalOstrich	Palumba	/Game/Pal/Texture/PalIcon/Normal/T_TropicalOstrich_icon_normal.T_TropicalOstrich_icon_normal	106	Planting:4,Gathering:4,Mining:5
+pal	DrillGame	Digtoise	/Game/Pal/Texture/PalIcon/Normal/T_DrillGame_icon_normal.T_DrillGame_icon_normal	107	Mining:4
+pal	SakuraSaurus	Broncherry	/Game/Pal/Texture/PalIcon/Normal/T_SakuraSaurus_icon_normal.T_SakuraSaurus_icon_normal	108	Planting:5
+pal	SakuraSaurus_Water	Broncherry Aqua	/Game/Pal/Texture/PalIcon/Normal/T_SakuraSaurus_Water_icon_normal.T_SakuraSaurus_Water_icon_normal	108B	Watering:5
+pal	LazyCatfish	Dumud	/Game/Pal/Texture/PalIcon/Normal/T_LazyCatfish_icon_normal.T_LazyCatfish_icon_normal	109	Watering:2,Mining:2,Transporting:1,Farming:1
+pal	LazyCatfish_Gold	Dumud Gild	/Game/Pal/Texture/PalIcon/Normal/T_LazyCatfish_Gold_icon_normal.T_LazyCatfish_Gold_icon_normal	109B	Watering:2,Mining:2,Transporting:1,Farming:4
+pal	Plesiosaur	Braloha	/Game/Pal/Texture/PalIcon/Normal/T_Plesiosaur_icon_normal.T_Plesiosaur_icon_normal	110	Planting:5,Gathering:5,Mining:3
+pal	AmaterasuWolf	Kitsun	/Game/Pal/Texture/PalIcon/Normal/T_AmaterasuWolf_icon_normal.T_AmaterasuWolf_icon_normal	111	Kindling:3
+pal	AmaterasuWolf_Dark	Kitsun Noct	/Game/Pal/Texture/PalIcon/Normal/T_AmaterasuWolf_Dark_icon_normal.T_AmaterasuWolf_Dark_icon_normal	111B	Kindling:4
+pal	Manticore	Blazehowl	/Game/Pal/Texture/PalIcon/Normal/T_Manticore_icon_normal.T_Manticore_icon_normal	112	Kindling:5,Lumbering:3
+pal	Manticore_Dark	Blazehowl Noct	/Game/Pal/Texture/PalIcon/Normal/T_Manticore_Dark_icon_normal.T_Manticore_Dark_icon_normal	112B	Kindling:5,Lumbering:3
+pal	HerculesBeetle	Warsect	/Game/Pal/Texture/PalIcon/Normal/T_HerculesBeetle_icon_normal.T_HerculesBeetle_icon_normal	113	Planting:3,Handiwork:3,Lumbering:4,Transporting:5
+pal	HerculesBeetle_Ground	Warsect Terra	/Game/Pal/Texture/PalIcon/Normal/T_HerculesBeetle_Ground_icon_normal.T_HerculesBeetle_Ground_icon_normal	113B	Handiwork:2,Mining:5,Transporting:5
+pal	SnowPeafowl	Frostplume	/Game/Pal/Texture/PalIcon/Normal/T_SnowPeafowl_icon_normal.T_SnowPeafowl_icon_normal	114	Gathering:2,Cooling:4
+pal	DarkFlameFox	Majex	/Game/Pal/Texture/PalIcon/Normal/T_DarkFlameFox_icon_normal.T_DarkFlameFox_icon_normal	115	Kindling:4,Handiwork:5,MedicineProduction:3,Transporting:2
+pal	WhiteMoth	Sibelyx	/Game/Pal/Texture/PalIcon/Normal/T_WhiteMoth_icon_normal.T_WhiteMoth_icon_normal	116	MedicineProduction:3,Cooling:3,Farming:3
+pal	WhiteMoth_Neutral	Sibelyx Primo	/Game/Pal/Texture/PalIcon/Normal/T_WhiteMoth_Neutral_icon_normal.T_WhiteMoth_Neutral_icon_normal	116B	MedicineProduction:3,Farming:4
+pal	GhostBeast	Maraith	/Game/Pal/Texture/PalIcon/Normal/T_GhostBeast_icon_normal.T_GhostBeast_icon_normal	117	Gathering:4,Mining:4
+pal	MushroomDragon	Shroomer	/Game/Pal/Texture/PalIcon/Normal/T_MushroomDragon_icon_normal.T_MushroomDragon_icon_normal	118	Planting:3,Handiwork:2,Gathering:3,Lumbering:2,Farming:3
+pal	MushroomDragon_Dark	Shroomer Noct	/Game/Pal/Texture/PalIcon/Normal/T_MushroomDragon_Dark_icon_normal.T_MushroomDragon_Dark_icon_normal	118B	Planting:3,Handiwork:3,Gathering:3,Lumbering:2
+pal	IceWitch	Icelyn	/Game/Pal/Texture/PalIcon/Normal/T_IceWitch_icon_normal.T_IceWitch_icon_normal	119	Handiwork:5,MedicineProduction:4,Cooling:5,Transporting:2
+pal	MummyPal	Gildra	/Game/Pal/Texture/PalIcon/Normal/T_MummyPal_icon_normal.T_MummyPal_icon_normal	120	Handiwork:5,MedicineProduction:4,Transporting:2
+pal	Umihebi	Jormuntide	/Game/Pal/Texture/PalIcon/Normal/T_Umihebi_icon_normal.T_Umihebi_icon_normal	121	Watering:7
+pal	Umihebi_Fire	Jormuntide Ignis	/Game/Pal/Texture/PalIcon/Normal/T_Umihebi_Fire_icon_normal.T_Umihebi_Fire_icon_normal	121B	Kindling:7
+pal	Suzaku	Suzaku	/Game/Pal/Texture/PalIcon/Normal/T_Suzaku_icon_normal.T_Suzaku_icon_normal	122	Kindling:5
+pal	Suzaku_Water	Suzaku Aqua	/Game/Pal/Texture/PalIcon/Normal/T_Suzaku_Water_icon_normal.T_Suzaku_Water_icon_normal	122B	Watering:6
+pal	FeatherOstrich	Dazemu	/Game/Pal/Texture/PalIcon/Normal/T_FeatherOstrich_icon_normal.T_FeatherOstrich_icon_normal	123	Gathering:2
+pal	SkyDragon	Quivern	/Game/Pal/Texture/PalIcon/Normal/T_SkyDragon_icon_normal.T_SkyDragon_icon_normal	124	Handiwork:2,Gathering:3,Mining:4,Transporting:5
+pal	SkyDragon_Grass	Quivern Botan	/Game/Pal/Texture/PalIcon/Normal/T_SkyDragon_Grass_icon_normal.T_SkyDragon_Grass_icon_normal	124B	Planting:5,Handiwork:2,Gathering:4,Mining:3,Transporting:4
+pal	LeafPrincess	Lullu	/Game/Pal/Texture/PalIcon/Normal/T_LeafPrincess_icon_normal.T_LeafPrincess_icon_normal	125	Planting:3,Handiwork:3,Gathering:2,MedicineProduction:3
+pal	SmallArmadillo	Kikit	/Game/Pal/Texture/PalIcon/Normal/T_SmallArmadillo_icon_normal.T_SmallArmadillo_icon_normal	126	Mining:1
+pal	GuardianDog	Yakumo	/Game/Pal/Texture/PalIcon/Normal/T_GuardianDog_icon_normal.T_GuardianDog_icon_normal	127	Gathering:2
+pal	SwordCutlassfish	Skutlass	/Game/Pal/Texture/PalIcon/Normal/T_SwordCutlassfish_icon_normal.T_SwordCutlassfish_icon_normal	128	Watering:4,Gathering:1,Lumbering:4
+pal	SwordCutlassfish_Fire	Skutlass Ignis	/Game/Pal/Texture/PalIcon/Normal/T_SwordCutlassfish_Fire_icon_normal.T_SwordCutlassfish_Fire_icon_normal	128B	Kindling:3,Watering:2,Gathering:2,Lumbering:3
+pal	VolcanicMonster	Reptyro	/Game/Pal/Texture/PalIcon/Normal/T_VolcanicMonster_icon_normal.T_VolcanicMonster_icon_normal	129	Kindling:5,Mining:5
+pal	VolcanicMonster_Ice	Reptyro Cryst	/Game/Pal/Texture/PalIcon/Normal/T_VolcanicMonster_Ice_icon_normal.T_VolcanicMonster_Ice_icon_normal	129B	Mining:5,Cooling:5
+pal	NightBlueHorse	Starryon	/Game/Pal/Texture/PalIcon/Normal/T_NightBlueHorse_icon_normal.T_NightBlueHorse_icon_normal	130	Gathering:5
+pal	NightBlueHorse_Neutral	Starryon Primo	/Game/Pal/Texture/PalIcon/Normal/T_NightBlueHorse_Neutral_icon_normal.T_NightBlueHorse_Neutral_icon_normal	130B	Gathering:7
+pal	RockBeast	Pierdon	/Game/Pal/Texture/PalIcon/Normal/T_RockBeast_icon_normal.T_RockBeast_icon_normal	131	Mining:5
+pal	RockBeast_Ice	Pierdon Cryst	/Game/Pal/Texture/PalIcon/Normal/T_RockBeast_Ice_icon_normal.T_RockBeast_Ice_icon_normal	131B	Mining:5,Cooling:6
+pal	WhiteTiger	Cryolinx	/Game/Pal/Texture/PalIcon/Normal/T_WhiteTiger_icon_normal.T_WhiteTiger_icon_normal	132	Handiwork:3,Lumbering:4,Cooling:4,Transporting:4
+pal	WhiteTiger_Ground	Cryolinx Terra	/Game/Pal/Texture/PalIcon/Normal/T_WhiteTiger_Ground_icon_normal.T_WhiteTiger_Ground_icon_normal	132B	Handiwork:2,Lumbering:6,Mining:5,Transporting:4
+pal	SmallYeti	Snugloo	/Game/Pal/Texture/PalIcon/Normal/T_SmallYeti_icon_normal.T_SmallYeti_icon_normal	133	Handiwork:2,Mining:3,Cooling:3,Transporting:2
+pal	Yeti	Wumpo	/Game/Pal/Texture/PalIcon/Normal/T_Yeti_icon_normal.T_Yeti_icon_normal	134	Handiwork:3,Lumbering:5,Cooling:5,Transporting:6
+pal	Yeti_Grass	Wumpo Botan	/Game/Pal/Texture/PalIcon/Normal/T_Yeti_Grass_icon_normal.T_Yeti_Grass_icon_normal	134B	Planting:3,Handiwork:3,Lumbering:5,Transporting:6
+pal	CandleGhost	Sootseer	/Game/Pal/Texture/PalIcon/Normal/T_CandleGhost_icon_normal.T_CandleGhost_icon_normal	135	Kindling:3,Handiwork:3,Gathering:2,Mining:3,Farming:2
+pal	VenusFlytrap	Carnibora	/Game/Pal/Texture/PalIcon/Normal/T_VenusFlytrap_icon_normal.T_VenusFlytrap_icon_normal	136	Planting:6,Handiwork:4,Gathering:4,Transporting:2
+pal	KingBahamut	Blazamut	/Game/Pal/Texture/PalIcon/Normal/T_KingBahamut_icon_normal.T_KingBahamut_icon_normal	137	Kindling:6,Mining:7
+pal	KingBahamut_Dragon	Blazamut Ryu	/Game/Pal/Texture/PalIcon/Normal/T_KingBahamut_Dragon_icon_normal.T_KingBahamut_Dragon_icon_normal	137B	Kindling:6,Mining:7
+pal	GrassGolem	Dualith	/Game/Pal/Texture/PalIcon/Normal/T_GrassGolem_icon_normal.T_GrassGolem_icon_normal	138	Planting:3,Gathering:3,Lumbering:5,Mining:6,Transporting:6
+pal	GrassGolem_Dark	Dualith Noct	/Game/Pal/Texture/PalIcon/Normal/T_GrassGolem_Dark_icon_normal.T_GrassGolem_Dark_icon_normal	138B	Planting:3,Gathering:3,Lumbering:5,Mining:6,Transporting:6
+pal	Anubis	Anubis	/Game/Pal/Texture/PalIcon/Normal/T_Anubis_icon_normal.T_Anubis_icon_normal	139	Handiwork:6,Mining:6,Transporting:4
+pal	Sekhmet	Sekhmet	/Game/Pal/Texture/PalIcon/Normal/T_Sekhmet_icon_normal.T_Sekhmet_icon_normal	140	Handiwork:6,Mining:3,Transporting:2
+pal	ScorpionMan	Prixter	/Game/Pal/Texture/PalIcon/Normal/T_ScorpionMan_icon_normal.T_ScorpionMan_icon_normal	141	Gathering:2,Lumbering:4,MedicineProduction:2
+pal	ScorpionMan_Electric	Prixter Lux	/Game/Pal/Texture/PalIcon/Normal/T_ScorpionMan_Electric_icon_normal.T_ScorpionMan_Electric_icon_normal	141B	GenerateElectricity:3,Gathering:2,Lumbering:4,MedicineProduction:2
+pal	CubeTurtle	Tetroise	/Game/Pal/Texture/PalIcon/Normal/T_CubeTurtle_icon_normal.T_CubeTurtle_icon_normal	142	Mining:4
+pal	CubeTurtle_Neutral	Tetroise Primo	/Game/Pal/Texture/PalIcon/Normal/T_CubeTurtle_Neutral_icon_normal.T_CubeTurtle_Neutral_icon_normal	142B	Mining:6
+pal	BadCatgirl	Nyafia	/Game/Pal/Texture/PalIcon/Normal/T_BadCatgirl_icon_normal.T_BadCatgirl_icon_normal	143	Handiwork:4,Gathering:4,Lumbering:2,Transporting:3
+pal	MimicDog	Mimog	/Game/Pal/Texture/PalIcon/Normal/T_MimicDog_icon_normal.T_MimicDog_icon_normal	144	Gathering:1,Transporting:2
+pal	DarkAlien	Xenovader	/Game/Pal/Texture/PalIcon/Normal/T_DarkAlien_icon_normal.T_DarkAlien_icon_normal	145	Lumbering:3,Transporting:2
+pal	WhiteAlienDragon	Xenogard	/Game/Pal/Texture/PalIcon/Normal/T_WhiteAlienDragon_icon_normal.T_WhiteAlienDragon_icon_normal	146	Mining:4
+pal	BlueberryFairy	Prunelia	/Game/Pal/Texture/PalIcon/Normal/T_BlueberryFairy_icon_normal.T_BlueberryFairy_icon_normal	147	Planting:3,Handiwork:1,Gathering:2,MedicineProduction:3,Transporting:1
+pal	GhostRabbit	Nitemary	/Game/Pal/Texture/PalIcon/Normal/T_GhostRabbit_icon_normal.T_GhostRabbit_icon_normal	148	Handiwork:4,Transporting:2
+pal	GhostRabbit_Grass	Nitemary Botan	/Game/Pal/Texture/PalIcon/Normal/T_GhostRabbit_Grass_icon_normal.T_GhostRabbit_Grass_icon_normal	148B	Planting:3,Handiwork:4,Transporting:2
+pal	BlackPuppy	Smokie	/Game/Pal/Texture/PalIcon/Normal/T_BlackPuppy_icon_normal.T_BlackPuppy_icon_normal	149	Gathering:2
+pal	BlackPuppy_Ice	Smokie Cryst	/Game/Pal/Texture/PalIcon/Normal/T_BlackPuppy_Ice_icon_normal.T_BlackPuppy_Ice_icon_normal	149B	Gathering:2,Cooling:2
+pal	MysteryMask	Omascul	/Game/Pal/Texture/PalIcon/Normal/T_MysteryMask_icon_normal.T_MysteryMask_icon_normal	150	Gathering:5
+pal	IceNarwhal	Whalaska	/Game/Pal/Texture/PalIcon/Normal/T_IceNarwhal_icon_normal.T_IceNarwhal_icon_normal	151	Watering:5,Cooling:6
+pal	IceNarwhal_Fire	Whalaska Ignis	/Game/Pal/Texture/PalIcon/Normal/T_IceNarwhal_Fire_icon_normal.T_IceNarwhal_Fire_icon_normal	151B	Kindling:5,Cooling:6
+pal	GrassRabbitMan	Verdash	/Game/Pal/Texture/PalIcon/Normal/T_GrassRabbitMan_icon_normal.T_GrassRabbitMan_icon_normal	152	Planting:4,Handiwork:5,Gathering:5,Lumbering:3,Transporting:3
+pal	GrimGirl	Splatterina	/Game/Pal/Texture/PalIcon/Normal/T_GrimGirl_icon_normal.T_GrimGirl_icon_normal	153	Handiwork:6,Lumbering:3,MedicineProduction:5,Transporting:2
+pal	GoldenHorse	Gildane	/Game/Pal/Texture/PalIcon/Normal/T_GoldenHorse_icon_normal.T_GoldenHorse_icon_normal	154	Gathering:5
+pal	SifuDog	Dogen	/Game/Pal/Texture/PalIcon/Normal/T_SifuDog_icon_normal.T_SifuDog_icon_normal	155	Handiwork:4,Gathering:3,Lumbering:3,MedicineProduction:2,Transporting:3
+pal	SumoDog	Bulldosu	/Game/Pal/Texture/PalIcon/Normal/T_SumoDog_icon_normal.T_SumoDog_icon_normal	156	Mining:4,Transporting:3
+pal	WhiteDeer	Celesdir	/Game/Pal/Texture/PalIcon/Normal/T_WhiteDeer_icon_normal.T_WhiteDeer_icon_normal	157	Gathering:4,Lumbering:7
+pal	WhiteDeer_Dark	Celesdir Noct	/Game/Pal/Texture/PalIcon/Normal/T_WhiteDeer_Dark_icon_normal.T_WhiteDeer_Dark_icon_normal	157B	Gathering:4,Lumbering:8
+pal	BlackMetalDragon	Astegon	/Game/Pal/Texture/PalIcon/Normal/T_BlackMetalDragon_icon_normal.T_BlackMetalDragon_icon_normal	158	Handiwork:3,Mining:7
+pal	WingGolem	Knocklem	/Game/Pal/Texture/PalIcon/Normal/T_WingGolem_icon_normal.T_WingGolem_icon_normal	159	Gathering:4,Mining:7,Transporting:7
+pal	WingGolem_Fire	Knocklem Ignis	/Game/Pal/Texture/PalIcon/Normal/T_WingGolem_Fire_icon_normal.T_WingGolem_Fire_icon_normal	159B	Kindling:5,Mining:7,Transporting:7
+pal	WhiteShieldDragon	Silvegis	/Game/Pal/Texture/PalIcon/Normal/T_WhiteShieldDragon_icon_normal.T_WhiteShieldDragon_icon_normal	160	Lumbering:6
+pal	BlueThunderHorse	Azurmane	/Game/Pal/Texture/PalIcon/Normal/T_BlueThunderHorse_icon_normal.T_BlueThunderHorse_icon_normal	161	GenerateElectricity:5
+pal	LongCat	Valentail	/Game/Pal/Texture/PalIcon/Normal/T_LongCat_icon_normal.T_LongCat_icon_normal	162	Gathering:2
+pal	ElecSnail	Snock	/Game/Pal/Texture/PalIcon/Normal/T_ElecSnail_icon_normal.T_ElecSnail_icon_normal	163	GenerateElectricity:4
+pal	ElecSnail_Ground	Snock Terra	/Game/Pal/Texture/PalIcon/Normal/T_ElecSnail_Ground_icon_normal.T_ElecSnail_Ground_icon_normal	163B	GenerateElectricity:4
+pal	DandelionGirl	Souffline	/Game/Pal/Texture/PalIcon/Normal/T_DandelionGirl_icon_normal.T_DandelionGirl_icon_normal	164	Planting:2,Transporting:2
+pal	BrownRabbit	Lapiron	/Game/Pal/Texture/PalIcon/Normal/T_BrownRabbit_icon_normal.T_BrownRabbit_icon_normal	165	Handiwork:3,Gathering:4,Mining:2,Transporting:1
+pal	HoodGhost	Hoodle	/Game/Pal/Texture/PalIcon/Normal/T_HoodGhost_icon_normal.T_HoodGhost_icon_normal	166	Handiwork:1,Transporting:1
+pal	ElecLizard	Slowatt	/Game/Pal/Texture/PalIcon/Normal/T_ElecLizard_icon_normal.T_ElecLizard_icon_normal	167	GenerateElectricity:3
+pal	OniGhostGirl	Bakemi	/Game/Pal/Texture/PalIcon/Normal/T_OniGhostGirl_icon_normal.T_OniGhostGirl_icon_normal	168	Handiwork:3,MedicineProduction:4,Transporting:2
+pal	KingSunfish	Solmora	/Game/Pal/Texture/PalIcon/Normal/T_KingSunfish_icon_normal.T_KingSunfish_icon_normal	169	Watering:4
+pal	KingSunfish_Thunder	Solmora Lux	/Game/Pal/Texture/PalIcon/Normal/T_KingSunfish_Thunder_icon_normal.T_KingSunfish_Thunder_icon_normal	169B	Watering:4,GenerateElectricity:6
+pal	SleeveRabbit	Lapure	/Game/Pal/Texture/PalIcon/Normal/T_SleeveRabbit_icon_normal.T_SleeveRabbit_icon_normal	170	Handiwork:6,Gathering:5
+pal	GhostDragon	Eidrolon	/Game/Pal/Texture/PalIcon/Normal/T_GhostDragon_icon_normal.T_GhostDragon_icon_normal	171	Transporting:6
+pal	GhostDragon_Fire	Eidrolon Ignis	/Game/Pal/Texture/PalIcon/Normal/T_GhostDragon_Fire_icon_normal.T_GhostDragon_Fire_icon_normal	171B	Kindling:6,Transporting:6
+pal	ThunderFluffyBird	Dynamoff	/Game/Pal/Texture/PalIcon/Normal/T_ThunderFluffyBird_icon_normal.T_ThunderFluffyBird_icon_normal	172	GenerateElectricity:6,Gathering:3,Transporting:3
+pal	RedFlowerBird	Tropicaw	/Game/Pal/Texture/PalIcon/Normal/T_RedFlowerBird_icon_normal.T_RedFlowerBird_icon_normal	173	Planting:5,Gathering:5
+pal	FoxExorcist	Flaracle	/Game/Pal/Texture/PalIcon/Normal/T_FoxExorcist_icon_normal.T_FoxExorcist_icon_normal	174	Kindling:7,Handiwork:6,Transporting:2
+pal	LotusDragon	Ophydia	/Game/Pal/Texture/PalIcon/Normal/T_LotusDragon_icon_normal.T_LotusDragon_icon_normal	175	Watering:5,Planting:7
+pal	ClownRabbit	Dupin	/Game/Pal/Texture/PalIcon/Normal/T_ClownRabbit_icon_normal.T_ClownRabbit_icon_normal	176	Kindling:7,Handiwork:5,MedicineProduction:4,Transporting:2
+pal	ThiefBird	Roujay	/Game/Pal/Texture/PalIcon/Normal/T_ThiefBird_icon_normal.T_ThiefBird_icon_normal	177	Gathering:5,Transporting:5
+pal	SnakeGirl	Venusa	/Game/Pal/Texture/PalIcon/Normal/T_SnakeGirl_icon_normal.T_SnakeGirl_icon_normal	178	Handiwork:6,Gathering:6,MedicineProduction:5,Transporting:2
+pal	MushroomLady	Mycora	/Game/Pal/Texture/PalIcon/Normal/T_MushroomLady_icon_normal.T_MushroomLady_icon_normal	179	Planting:6,Handiwork:4,Gathering:4,MedicineProduction:6
+pal	LanternButler	Loomen	/Game/Pal/Texture/PalIcon/Normal/T_LanternButler_icon_normal.T_LanternButler_icon_normal	180	Kindling:4,Handiwork:4,MedicineProduction:4
+pal	MoonChild	Wistella	/Game/Pal/Texture/PalIcon/Normal/T_MoonChild_icon_normal.T_MoonChild_icon_normal	181	Handiwork:6,MedicineProduction:6,Transporting:1
+pal	MonochromeQueen	Solenne	/Game/Pal/Texture/PalIcon/Normal/T_MonochromeQueen_icon_normal.T_MonochromeQueen_icon_normal	182	Handiwork:8,Gathering:4,Transporting:2
+pal	KabukiMan	Renjishi	/Game/Pal/Texture/PalIcon/Normal/T_KabukiMan_icon_normal.T_KabukiMan_icon_normal	183	Kindling:8,Handiwork:6,Gathering:5,Transporting:5
+pal	DomeArmorDragon	Aegidron	/Game/Pal/Texture/PalIcon/Normal/T_DomeArmorDragon_icon_normal.T_DomeArmorDragon_icon_normal	184	Mining:8
+pal	ElecPanda	Grizzbolt	/Game/Pal/Texture/PalIcon/Normal/T_ElecPanda_icon_normal.T_ElecPanda_icon_normal	185	GenerateElectricity:5,Handiwork:4,Lumbering:3,Transporting:5
+pal	LilyQueen	Lyleen	/Game/Pal/Texture/PalIcon/Normal/T_LilyQueen_icon_normal.T_LilyQueen_icon_normal	186	Planting:7,Handiwork:5,Gathering:6,MedicineProduction:5
+pal	LilyQueen_Dark	Lyleen Noct	/Game/Pal/Texture/PalIcon/Normal/T_LilyQueen_Dark_icon_normal.T_LilyQueen_Dark_icon_normal	186B	Handiwork:5,Gathering:6,MedicineProduction:7
+pal	ThunderDragonMan	Orserk	/Game/Pal/Texture/PalIcon/Normal/T_ThunderDragonMan_icon_normal.T_ThunderDragonMan_icon_normal	187	GenerateElectricity:8,Handiwork:3,Transporting:4
+pal	Horus	Faleris	/Game/Pal/Texture/PalIcon/Normal/T_Horus_icon_normal.T_Horus_icon_normal	188	Kindling:6,Transporting:3
+pal	Horus_Water	Faleris Aqua	/Game/Pal/Texture/PalIcon/Normal/T_Horus_Water_icon_normal.T_Horus_Water_icon_normal	188B	Watering:6,Transporting:5
+pal	BlackGriffon	Shadowbeak	/Game/Pal/Texture/PalIcon/Normal/T_BlackGriffon_icon_normal.T_BlackGriffon_icon_normal	189	Gathering:2
+pal	MoonQueen	Selyne	/Game/Pal/Texture/PalIcon/Normal/T_MoonQueen_icon_normal.T_MoonQueen_icon_normal	190	Handiwork:7,MedicineProduction:6,Transporting:3
+pal	SnowTigerBeastman	Bastigor	/Game/Pal/Texture/PalIcon/Normal/T_SnowTigerBeastman_icon_normal.T_SnowTigerBeastman_icon_normal	191	Lumbering:6,Mining:5,Cooling:8
+pal	BlueSkyDragon	Shaolong	/Game/Pal/Texture/PalIcon/Normal/T_BlueSkyDragon_icon_normal.T_BlueSkyDragon_icon_normal	192	Watering:8,Gathering:5
+pal	Mothman	Silvance	/Game/Pal/Texture/PalIcon/Normal/T_Mothman_icon_normal.T_Mothman_icon_normal	193	Planting:6,Handiwork:6,Gathering:4,MedicineProduction:8,Transporting:2
+pal	FlowerPrince	Dandilord	/Game/Pal/Texture/PalIcon/Normal/T_FlowerPrince_icon_normal.T_FlowerPrince_icon_normal	194	Planting:8,Handiwork:6,Gathering:5,MedicineProduction:6,Transporting:3
+pal	NightLady	Bellanoir	/Game/Pal/Texture/PalIcon/Normal/T_NightLady_icon_normal.T_NightLady_icon_normal	195	Handiwork:5,MedicineProduction:5,Transporting:4
+pal	NightLady_Dark	Bellanoir Libero	/Game/Pal/Texture/PalIcon/Normal/T_NightLady_Dark_icon_normal.T_NightLady_Dark_icon_normal	195B	Handiwork:6,MedicineProduction:7,Transporting:4
+pal	DarkMechaDragon	Xenolord	/Game/Pal/Texture/PalIcon/Normal/T_DarkMechaDragon_icon_normal.T_DarkMechaDragon_icon_normal	196	Gathering:2
+pal	LegendDeer	Hartalis	/Game/Pal/Texture/PalIcon/Normal/T_LegendDeer_icon_normal.T_LegendDeer_icon_normal	197	Gathering:7,Lumbering:7
+pal	SaintCentaur	Paladius	/Game/Pal/Texture/PalIcon/Normal/T_SaintCentaur_icon_normal.T_SaintCentaur_icon_normal	198	Lumbering:6,Mining:6
+pal	BlackCentaur	Necromus	/Game/Pal/Texture/PalIcon/Normal/T_BlackCentaur_icon_normal.T_BlackCentaur_icon_normal	199	Lumbering:6,Mining:6
+pal	IceHorse	Frostallion	/Game/Pal/Texture/PalIcon/Normal/T_IceHorse_icon_normal.T_IceHorse_icon_normal	200	Cooling:7
+pal	IceHorse_Dark	Frostallion Noct	/Game/Pal/Texture/PalIcon/Normal/T_IceHorse_Dark_icon_normal.T_IceHorse_Dark_icon_normal	200B	Gathering:7
+pal	PoseidonOrca	Neptilius	/Game/Pal/Texture/PalIcon/Normal/T_PoseidonOrca_icon_normal.T_PoseidonOrca_icon_normal	201	Watering:7
+pal	JetDragon	Jetragon	/Game/Pal/Texture/PalIcon/Normal/T_JetDragon_icon_normal.T_JetDragon_icon_normal	202	Gathering:8
+pal	KingWhale	Panthalus	/Game/Pal/Texture/PalIcon/Normal/T_KingWhale_icon_normal.T_KingWhale_icon_normal	203	
+pal	WorldTreeDragon	Astralym	/Game/Pal/Texture/PalIcon/Normal/T_WorldTreeDragon_icon_normal.T_WorldTreeDragon_icon_normal	204	
+pal	YakushimaBoss001	Eye of Cthulhu	/Game/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaBoss001_icon_normal.T_YakushimaBoss001_icon_normal		Transporting:4
+pal	YakushimaBoss001_Small	Demon Eye	/Game/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaBoss001_Small_icon_normal.T_YakushimaBoss001_Small_icon_normal		Transporting:1
+pal	YakushimaMonster001	Green Slime	/Game/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster001_icon_normal.T_YakushimaMonster001_icon_normal		Transporting:1
+pal	YakushimaMonster001_Blue	Blue Slime	/Game/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster001_Blue_icon_normal.T_YakushimaMonster001_Blue_icon_normal		Transporting:1
+pal	YakushimaMonster001_Pink	Illuminant Slime	/Game/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster001_Pink_icon_normal.T_YakushimaMonster001_Pink_icon_normal		Transporting:1
+pal	YakushimaMonster001_Purple	Purple Slime	/Game/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster001_Purple_icon_normal.T_YakushimaMonster001_Purple_icon_normal		Transporting:1
+pal	YakushimaMonster001_Rainbow	Rainbow Slime	/Game/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster001_Rainbow_icon_normal.T_YakushimaMonster001_Rainbow_icon_normal		Transporting:1
+pal	YakushimaMonster001_Red	Red Slime	/Game/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster001_Red_icon_normal.T_YakushimaMonster001_Red_icon_normal		Transporting:1
+pal	YakushimaMonster002	Enchanted Sword	/Game/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster002_icon_normal.T_YakushimaMonster002_icon_normal		Lumbering:1
+pal	YakushimaMonster003	Cave Bat	/Game/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster003_icon_normal.T_YakushimaMonster003_icon_normal		Gathering:1
+pal	YakushimaMonster003_Purple	Illuminant Bat	/Game/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster003_Purple_icon_normal.T_YakushimaMonster003_Purple_icon_normal		Gathering:1
+passive	MutationPal_Babysitter	Babysitter	6	While at a base, increases Pal Egg production speed by +30% and | incubation speed by +30% for Pals assigned to a Breeding Farm.	PalPassiveSkillChange_Consumable_MutationPal_Babysitter
+passive	MutationPal_ExplosionResist	Heavily Armored	6	Immune to Explosion Damage	PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist
+passive	MutationPal_Mutant	Idiosyncratic	6	Pal and Player Auto Health Regeneration Rate +50% | Defense +25% | Immune to Poison Damage | Immune to Burn Damage	PalPassiveSkillChange_Consumable_MutationPal_Mutant
+passive	MutationPal_Immortal	Immortality	6	Absorbs 5% of damage dealt and restores Health. | Pal Auto Health Regeneration Rate +100% | Attack +15%	PalPassiveSkillChange_Consumable_MutationPal_Immortal
+passive	RideJumpCount_Increase2	Sky Strider	6	Mounted Jump Count +2	PalPassiveSkillChange_Consumable_RideJumpCount_Increase2
+passive	WorldTree_CraftSpeed	Demon’s Hand	5	Work Speed +90% | SAN drops +15.0% faster. | World Tree resources will not vanish when approached.	PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed
+passive	WorldTree_MoveSpeed	Dimensional Leap	5	Movement Speed +50% | Hunger decreases +15.0% faster. | World Tree resources will not vanish when approached.	PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed
+passive	WorldTree_ATK_DEF	God of Destruction	5	Attack +40% | Defense +20% | Max Health -50% | World Tree resources will not vanish when approached.	PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF
+passive	WorldTree_Sanity	Hermit Sage	5	SAN drops +50.0% slower. | Work Speed -20% | World Tree resources will not vanish when approached.	PalPassiveSkillChange_Consumable_WorldTree_Sanity
+passive	WorldTreeDragon	Homeostasis	5	Pal Auto Health Regeneration Rate +1000% | While mounted, nullifies damage the Player takes from enemy attacks (excluding K.O. effects). | World Tree resources will not vanish when approached.	
+passive	WorldTree_DEF	Sanctified Meat Shield	5	Defense +50% | Attack -30% | World Tree resources will not vanish when approached.	PalPassiveSkillChange_Consumable_WorldTree_DEF
+passive	WorldTree_ATK	Twin-Edged Holy Blade	5	Attack +50% | Defense -30% | World Tree resources will not vanish when approached.	PalPassiveSkillChange_Consumable_WorldTree_ATK
+passive	WorldTree_FullStomach	World Tree's Bounty	5	Hunger decreases +50.0% slower. | Max Health -20% | World Tree resources will not vanish when approached.	PalPassiveSkillChange_Consumable_WorldTree_FullStomach
+passive	DesertBoss	Above the Law	4	Merchant price bonus +25% (Does not stack) | While fighting together, all criminal acts become legal.	
+passive	SnowTigerBeastman_otomo	Conviction	4	Immune to Flinch. | Immune to Knockback. | Bjorn & Bastigor get +30% to Attack and Defense for 15 seconds when Partner Skill is used to attack. (Does not stack)	
+passive	ForestBoss	Defender's Verdict	4	Deal -999% damage to Pals. | Damage dealt to humans +150%.	
+passive	PAL_ALLAttack_up3	Demon God	4	Attack +30% | Defense +5%	PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3
+passive	Deffence_up3	Diamond Body	4	Defense +30% | Immune to Flinch | Immune to Knockback	PalPassiveSkillChange_Consumable_Deffence_up3
+passive	SnowBoss	DNA Modification	4	SAN values do not decrease. | While at a base, increases research speed by +30%. (Does not stack) | While at a base, increases the odds of mutations by +2%. (Does not stack)	
+passive	Stamina_Up_3	Eternal Engine	4	Max Stamina +75% | *This effect is only valid for rideable Pals.	PalPassiveSkillChange_Consumable_Stamina_Up_3
+passive	EternalFlame	Eternal Flame	4	Fire Attack Damage Increase 30% | Electric Attack Damage Increase 30%	
+passive	ElectricBoss	Flameheart	4	Faster Health recovery when afflicted with Burn. | Every time the Player dances for 1 second, | Increase Axel's Attack and Defense by +3% | This effect stacks up to 30 times. | Once 10 seconds have passed after the last application, the stack decreases by 3 every second.	
+passive	GrassBoss	Gimme That!	4	While in party, increases the number of items dropped when an enemy is defeated by +30%. (Does not stack) | While in party, enemies have a 10% chance of dropping Gold Coins when defeated. (Does not stack)	
+passive	PAL_Sanity_Down_3	Heart of the Immovable King	4	SAN drops +20.0% slower.	PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3
+passive	Invader	Invader	4	Dark Attack Damage Increase 30% | Dragon Attack Damage Increase 30%	
+passive	SwimSpeed_up_3	King of the Waves	4	Movement Speed on water +50%	PalPassiveSkillChange_Consumable_SwimSpeed_up_3
+passive	SelfDeathAddItemDrop_up_3	Lavish Hospitality	4	Drop Items obtained from this Pal +100%	
+passive	Legend	Legend	4	Attack +20% | Defense +20% | Movement Speed +20%	
+passive	RideJumpCount_Increase1	Lightfooted	4	Mounted Jump Count +1	
+passive	Rare	Lucky	4	Attack +15% | Defense +15% | Work Speed +20%	
+passive	Nushi	Lunker	4	Water Attack Damage Increase 20% | Ice Attack Damage Increase 20% | Defense +20%	
+passive	PAL_FullStomach_Down_3	Mastery of Fasting	4	Hunger decreases +20.0% slower.	PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3
+passive	SakurajimaBoss	Moonflower Blade	4	Player Movement Speed +15% at night. (Does not stack) | While fighting together, Player melee attacks | do not consume Stamina, and are always critical hits.	
+passive	WorkSuitabilityAddRank_MonsterFarm_2	Ranch Master	4	Farming's Work Suitability +2	
+passive	CraftSpeed_up3	Remarkable Craftsmanship	4	Work Speed +75%	PalPassiveSkillChange_Consumable_CraftSpeed_up3
+passive	Salvation	Savior	4	Neutral Attack Damage Increase 30% | Grass Attack Damage Increase 30%	
+passive	Witch	Siren of the Void	4	Dark Attack Damage Increase 30% | Ice Attack Damage Increase 30%	
+passive	SorajimaBoss	Still Waters	4	Immune to all status effects. | Auto Health Recovery Speed +500% | Damage increases with higher Health. (Max +50%)	
+passive	MoveSpeed_up_3	Swift	4	Movement Speed +30%	PalPassiveSkillChange_Consumable_MoveSpeed_up_3
+passive	VikingBoss	Tenacity	4	Immune to Flinch. | Immune to Knockback. | Survives lethal damage with 1 Health and becomes invincible with +100% Attack for 10 seconds. | When effect ends, becomes incapacitated.	
+passive	Vampire	Vampiric	4	Absorbs 5% of damage dealt and restores Health. | Does not sleep at night and continues to work.	PalPassiveSkillChange_Consumable_Vampire
+passive	SwimSpeed_up_2	Ace Swimmer	3	Movement Speed on water +40%	PalPassiveSkillChange_SwimSpeed_up_2
+passive	CraftSpeed_up2	Artisan	3	Work Speed +50%	PalPassiveSkillChange_CraftSpeed_up2
+passive	Deffence_up2	Burly Body	3	Defense +20% | Immune to Flinch	PalPassiveSkillChange_Deffence_up2
+passive	ElementBoost_Normal_2_PAL	Celestial Emperor	3	Neutral Attack Damage Increase 30%	
+passive	PAL_FullStomach_Down_2	Diet Lover	3	Hunger decreases +15.0% slower.	table
+passive	ElementBoost_Dragon_2_PAL	Divine Dragon	3	Dragon Attack Damage Increase 30%	
+passive	ElementBoost_Earth_2_PAL	Earth Emperor	3	Earth Attack Damage Increase 30%	
+passive	WorkSuitabilityAddRank_MonsterFarm_1	Farmhand	3	Farming's Work Suitability +1	
+passive	PAL_ALLAttack_up2	Ferocious	3	Attack +20%	table
+passive	ElementBoost_Fire_2_PAL	Flame Emperor	3	Fire Attack Damage Increase 30%	
+passive	AutoHPRegeneRate_Passive	Healing Coach	3	Player Auto Health Regeneration Rate +5%	PalPassiveSkillChange_AutoHPRegeneRate_Passive
+passive	ElementBoost_Ice_2_PAL	Ice Emperor	3	Ice Attack Damage Increase 30%	
+passive	Stamina_Up_1	Infinite Stamina	3	Max Stamina +50% | *This effect is only valid for rideable Pals.	PalPassiveSkillChange_Stamina_Up_1
+passive	TrainerLogging_up1	Logging Foreman	3	Player Logging Efficiency Increase 25%	table
+passive	ElementBoost_Thunder_2_PAL	Lord of Lightning	3	Electric Attack Damage Increase 30%	
+passive	ElementBoost_Aqua_2_PAL	Lord of the Sea	3	Water Attack Damage Increase 30%	
+passive	ElementBoost_Dark_2_PAL	Lord of the Underworld	3	Dark Attack Damage Increase 30%	
+passive	TrainerMining_up1	Mine Foreman	3	Player Mining Efficiency Increase 25%	table
+passive	TrainerWorkSpeed_UP_1	Motivational Leader	3	Player Work Speed Increase 25%	PalPassiveSkillChange_TrainerWorkSpeed_UP_1
+passive	SalePrice_Up_1	Noble	3	Merchant price bonus +5%	PalPassiveSkillChange_SalePrice_Up_1
+passive	Test_PalEgg_HatchingSpeed_Up	Philanthropist	3	When assigned to a Breeding Farm, breeding speed is increased by 100%.	table
+passive	ReloadSpeedUp_Passive	Reload Master	3	Player Reload Speed +4%	PalPassiveSkillChange_ReloadSpeedUp_Passive
+passive	MoveSpeed_up_2	Runner	3	Movement Speed +20%	PalPassiveSkillChange_MoveSpeed_up_2
+passive	CoolTimeReduction_Up_1	Serenity	3	Active skill cooldown reduction 30% | Attack +10%	PalPassiveSkillChange_CoolTimeReduction_Up_1
+passive	SelfDeathAddItemDrop_up_2	Service-Minded	3	Drop Items obtained from this Pal +50%	
+passive	ElementBoost_Leaf_2_PAL	Spirit Emperor	3	Grass Attack Damage Increase 30%	
+passive	TrainerDEF_UP_1	Stronghold Strategist	3	Player Defense Increase 10%	PalPassiveSkillChange_TrainerDEF_UP_1
+passive	TrainerATK_UP_1	Vanguard	3	Player Attack Increase 10%	PalPassiveSkillChange_TrainerATK_UP_1
+passive	PlayerSP_DecreaseRate_Passive	Wellness Watcher	3	Player Stamina Consumption Reduction +5.0%	PalPassiveSkillChange_PlayerSP_DecreaseRate_Passive
+passive	MiniNushi	Whopper	3	Water Attack Damage Increase 5% | Ice Attack Damage Increase 5% | Defense +5%	
+passive	PAL_Sanity_Down_2	Workaholic	3	SAN drops +15.0% slower.	table
+passive	Deffence_up2_2	Heavyweight	2	Defense +20% | Immune to Knockback	
+passive	Noukin	Musclehead	2	Attack +30% | Work Speed -50%	PalPassiveSkillChange_Noukin
+passive	ElementResist_Normal_1_PAL	Abnormal	1	Neutral Damage Reduction 10%	
+passive	PAL_oraora	Aggressive	1	Attack +10% | Defense -10%	
+passive	ElementBoost_Dragon_1_PAL	Blood of the Dragon	1	Dragon Attack Damage Increase 10%	
+passive	ElementResist_Leaf_1_PAL	Botanical Barrier	1	Grass Damage Reduction 10%	
+passive	PAL_ALLAttack_up1	Brave	1	Attack +10%	table
+passive	ElementBoost_Thunder_1_PAL	Capacitor	1	Electric Attack Damage Increase 10%	
+passive	ElementResist_Dark_1_PAL	Cheery	1	Dark Damage Reduction 10%	
+passive	ElementBoost_Ice_1_PAL	Coldblooded	1	Ice Attack Damage Increase 10%	
+passive	PAL_conceited	Conceited	1	Work Speed +10% | Defense -10%	
+passive	PAL_FullStomach_Down_1	Dainty Eater	1	Hunger decreases +10.0% slower.	table
+passive	ElementResist_Dragon_1_PAL	Dragonkiller	1	Dragon Damage Reduction 10%	
+passive	ElementResist_Earth_1_PAL	Earthquake Resistant	1	Earth Damage Reduction 10%	
+passive	SalePrice_Up_2	Fine Furs	1	Merchant price bonus +3%	table
+passive	Stamina_Up_2	Fit as a Fiddle	1	Max Stamina +25% | *This effect is only valid for rideable Pals.	table
+passive	ElementBoost_Leaf_1_PAL	Fragrant Foliage	1	Grass Attack Damage Increase 10%	
+passive	Deffence_up1	Hard Skin	1	Defense +10%	table
+passive	ElementResist_Ice_1_PAL	Heated Body	1	Ice Damage Reduction 10%	
+passive	PAL_rude	Hooligan	1	Attack +15% | Work Speed -10%	
+passive	ElementBoost_Aqua_1_PAL	Hydromaniac	1	Water Attack Damage Increase 10%	
+passive	CoolTimeReduction_Up_2	Impatient	1	Active skill cooldown reduction 15%	table
+passive	Nocturnal	Insomnia	1	Does not sleep and continues to work even at night.	table
+passive	ElementResist_Thunder_1_PAL	Insulated Body	1	Electric Damage Reduction 10%	
+passive	PAL_masochist	Masochist	1	Defense +15% | Attack -15%	
+passive	MoveSpeed_up_1	Nimble	1	Movement Speed +10%	table
+passive	Alien	Otherworldly Cells	1	Attack +10% | Fire Damage Reduction 15% | Electric Damage Reduction 15%	
+passive	PAL_Sanity_Down_1	Positive Thinker	1	SAN drops +10.0% slower.	table
+passive	ElementBoost_Earth_1_PAL	Power of Gaia	1	Earth Attack Damage Increase 10%	
+passive	ElementBoost_Fire_1_PAL	Pyromaniac	1	Fire Attack Damage Increase 10%	
+passive	PAL_sadist	Sadist	1	Attack +15% | Defense -15%	
+passive	CraftSpeed_up1	Serious	1	Work Speed +20%	table
+passive	SwimSpeed_up_1	Sleek Stroke	1	Movement Speed on water +30%	table
+passive	ElementBoost_Normal_1_PAL	Spirit of Zen	1	Neutral Attack Damage Increase 10%	
+passive	ElementResist_Fire_1_PAL	Suntan Lover	1	Fire Damage Reduction 10%	
+passive	ElementBoost_Dark_1_PAL	Veil of Darkness	1	Dark Attack Damage Increase 10%	
+passive	ElementResist_Aqua_1_PAL	Waterproof	1	Water Damage Reduction 10%	
+passive	PAL_CorporateSlave	Work Slave	1	Work Speed +30% | Attack -30%	table
+passive	CraftSpeed_down1	Clumsy	-1	Work Speed -10%	
+passive	PAL_ALLAttack_down1	Coward	-1	Attack -10%	
+passive	Deffence_down1	Downtrodden	-1	Defense -10%	
+passive	CoolTimeReduction_Down_1	Easygoing	-1	Active skill cooldown extension -15%	
+passive	PAL_FullStomach_Up_1	Glutton	-1	Hunger decreases +10.0% faster.	
+passive	NonKilling	Mercy Hit	-1	Pacifist. | Will not reduce the target's Health below 1.	table
+passive	NightOwl	Night Owl	-1	Tends to nap through the day, due to being nocturnal.	
+passive	SalePrice_Down_1	Shabby	-1	Merchant price penalty -10%	
+passive	Stamina_Down_1	Sickly	-1	Max Stamina -25% | *This effect is only valid for rideable Pals.	
+passive	PAL_Sanity_Up_1	Unstable	-1	SAN drops +10.0% faster.	
+passive	PAL_FullStomach_Up_2	Bottomless Stomach	-2	Hunger decreases +15.0% faster.	
+passive	PAL_Sanity_Up_2	Destructive	-2	SAN drops +15.0% faster.	
+passive	Deffence_down2	Brittle	-3	Defense -20%	
+passive	PAL_ALLAttack_down2	Pacifist	-3	Attack -20%	
+passive	CraftSpeed_down2	Slacker	-3	Work Speed -30%	

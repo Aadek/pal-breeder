@@ -1,0 +1,7 @@
+pals	888	7
+plan	463	54
+node	1	0	bred	Anubis	Anubis	wildcard		Legend, Swift	23		
+node	2	1	bred	SnowPeafowl	Frostplume	opposite_wildcard		Swift	6		
+node	3	2	owned	GhostDragon	Eidrolon	male	27,20	Swift, Waterproof			
+node	4	2	owned	SwordCutlassfish	Skutlass	female	21,29				
+node	5	1	wild	JetDragon	Jetragon	wildcard		Legend, Divine Dragon			
