@@ -93,7 +93,11 @@ npm test
 powershell -ExecutionPolicy Bypass -File build.ps1
 ```
 
-After a game update, make the lists again with `palcalc-helper/make-pals.js` and `pal-breeder/test/make-drops.js`; each says at the top how it is used.
+After a game update, make the list of Pals again with `palcalc-helper/make-pals.js`; it says at the top how it is used. Drops need nothing: the mod reads them from the game.
+
+## Made with AI
+
+Most of the code and the texts were written by Claude (Anthropic). A human, the author, directed the design, decided what went in, and tested the mod in the real game.
 
 ## Thanks
 
