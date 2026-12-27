@@ -440,7 +440,7 @@ local function stale()   -- what is wrong with the list, in words, or nothing
   if not file or not next(book) then return "No Palbox scan yet. Hold G at the Palbox to scan" end
   local n = 0; for _, c in pairs(unread) do n = n + c end; if n == 0 then return end
   local f = io.open(DATA .. "last-scan.txt", "r"); local at; if f then for l in f:lines() do at = at or tonumber(l) end; f:close() end
-  return n .. (n == 1 and " Pal in your Palbox is" or " Pals in your Palbox are") .. " not on the list yet. Hold G at the Palbox to scan" .. (at and " (last scan " .. os.date("%b %d, %I:%M %p", at) .. ")" or "")
+  return "Out of date scan" .. (at and " (last scan " .. os.date("%b %d, %I:%M %p", at) .. ")" or "")
 end
 local PALPEDIA, calc = 6, require("calculator")   -- its tab number
 local function palpedia()   -- opens the game's Palpedia at one Pal: first the tab, and once its page is there the Pal

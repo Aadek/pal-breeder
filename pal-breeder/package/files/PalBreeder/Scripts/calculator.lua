@@ -367,10 +367,14 @@ end
 local function sign(nodes, names) local l = { table.concat(names, "|") }; for _, n in ipairs(nodes) do l[#l + 1] = n.child .. n.kind .. n.id .. n.gender .. n.at end; return table.concat(l, ";") end
 local function isSaved(p) if not saved then readSaved() end; local k = sign(p.nodes, asked); for _, s in ipairs(saved) do if s.world == world() and sign(s.nodes, s.asked) == k then return true end end; return false end
 local function species(id) return (id:lower():gsub("^boss_", "")) end
+local function had(s, nodes, root)   -- Pals the player has already do not stand in for a step: the calculator knew them and chose to breed or catch. Only one that comes later does
+  local steps = {}; for i, n in ipairs(nodes) do if (i > 1 or root) and n.kind ~= "owned" and n.kind ~= "either" then steps[species(n.id)] = true end end; if root then steps[species(nodes[1].id)] = true else steps[species(nodes[1].id)] = nil end
+  for _, c in pairs(owned) do if steps[species(c[4])] then s.had[c[1]] = true end end
+end
 local function savePath()
-  if not plan or waiting or isSaved(plan) then return end; readOwned(); local root = plan.nodes[1]
+  if not plan or waiting or isSaved(plan) then return end; readOwned()
   local s = { when = os.time(), world = world(), minutes = plan.minutes, asked = asked, had = {}, nodes = {}, title = "", wild = askedWith.wild, surgery = askedWith.surgery }
-  for _, c in pairs(owned) do if species(c[4]) == species(root.id) then s.had[c[1]] = true end end   -- one the player had before does not finish the path
+  had(s, plan.nodes, true)
   for i, n in ipairs(plan.nodes) do local a, b = owned[n.at], owned[n.other]; n.mine, n.mine2 = a and a[1] or "", b and b[1] or ""; s.nodes[i] = n end
   table.insert(saved, 1, s); writeSaved(); readSaved(); picked = 1; if savedUi and ok(savedUi.scroll) then savedUi.scroll:SetScrollOffset(0) end; say("calc: path saved, " .. #saved .. " in all")
 end
@@ -380,7 +384,7 @@ local function fresh(s)   -- the tree as it stands now: a Pal the player has tak
   local function free(c, n, sex) local g = sexOf(c); return not used[c[1]] and not (sex and g ~= sex) and not ((n.gender == "male" or n.gender == "female") and g ~= n.gender) end
   local function find(n, sex)
     local best, least; for _, c in ipairs(by[species(n.id)] or {}) do
-      if free(c, n, sex) and not (n == s.nodes[1] and s.had[c[1]]) then local has, some = "," .. (c[12] or "") .. ",", 0; for _ in has:gmatch("[^,]+") do some = some + 1 end
+      if free(c, n, sex) and not (s.had[c[1]] and (n == s.nodes[1] or n.kind ~= "owned" and n.kind ~= "either")) then local has, some = "," .. (c[12] or "") .. ",", 0; for _ in has:gmatch("[^,]+") do some = some + 1 end
         local extra = 0; for _, name in ipairs(s.asked) do local p = byName[name]; if p and has:find("," .. p.id .. ",", 1, true) then some = some - 1; if not gives(n, name) then extra = extra + 1 end elseif gives(n, name) or n == s.nodes[1] then some = nil; break end end
         local rank = some and some * 1000 - extra * 1e5 - (tonumber(c[8]) or 0) - (tonumber(c[10]) or 0) - (tonumber(c[11]) or 0) - ((c[1] == n.mine or c[1] == n.mine2) and 0.5 or 0); if rank and (not least or rank < least) then best, least = c, rank end end end   -- looked for anew each time, in case there is a better one: wanted passives the path does not have yet, the fewest passives that only get in the way, then the best IVs, then the one the path was made with
     return best
@@ -418,7 +422,7 @@ local function answered(s, got)
   if best and edited and least > 0 and least == now then return end   -- What Is Left names the passives to get; fresh() has picked the own Pals anew for the wishes of now
   if not best or least > now then s.said = got.error and "That did not work: " .. got.error or "No other way found, the path stays as it is"; return end
   readOwned(); for _, n in ipairs(best.nodes) do local a, b = owned[n.at], owned[n.other]; n.mine, n.mine2 = a and a[1] or "", b and b[1] or "" end
-  local same = sign(s.nodes, {}) == sign(best.nodes, {}); s.nodes = best.nodes; s.minutes = best.minutes; s.when = os.time(); s.said = same and "Still the quickest way" or "Updated with your Pals of now"; writeSaved()
+  local same = sign(s.nodes, {}) == sign(best.nodes, {}); s.nodes = best.nodes; had(s, best.nodes); s.minutes = best.minutes; s.when = os.time(); s.said = same and "Still the quickest way" or "Updated with your Pals of now"; writeSaved()
 end
 local function closeMenu() if not ui.menu then return end; if ui.menu.want then ui.panel, ui.buttons, ui.drop, ui.info, ui.told, ui.under, ui.slots = ui.page, ui.pageButtons, nil, nil, nil, nil, nil end; ui.menu = nil; ui.pop:ClearChildren(); if ui.unsaved then ui.unsaved = nil; writeSaved(); drawSaved() end end
 -- the menu of the right mouse button, like the one of the party presets (preset-menu-*.png)
