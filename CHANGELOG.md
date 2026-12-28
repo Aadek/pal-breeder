@@ -1,6 +1,6 @@
 # Changes
 
-## Unreleased
+## 1.0.2 (2026-12-27)
 - Breeding pairs are read from your own game each time it starts, so they fit your game version.
 - The calculator says how to get the Golden Chikipi: where, from which parents and how likely.
 - It no longer says to catch Pals that are not in the wild, such as raid bosses, and says where they come from: the slab of their raid and its egg, a mission or a boss fight.
