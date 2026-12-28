@@ -2,6 +2,10 @@
 
 ## Unreleased
 - Breeding pairs are read from your own game each time it starts, so they fit your game version.
+- The calculator says how to get the Golden Chikipi: where, from which parents and how likely.
+- It no longer says to catch Pals that are not in the wild, such as raid bosses, and says where they come from: the slab of their raid and its egg, a mission or a boss fight.
+- The pop-up of a bred Pal shows uneven gender odds, the Alpha chance and the special mutation of the Ancient Hatchery.
+- The name tag of a Pal shows its breeding rank.
 - The About page credits PalCalc as the inspiration and names the licence of Pal Breeder, which is now in the zip too.
 
 ## 1.0.1 (2026-12-27)

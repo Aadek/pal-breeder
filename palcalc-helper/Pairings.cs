@@ -61,6 +61,13 @@ static class Pairings
         });
     }
 
+    // the Pals the game places in the wild; nothing when that part of the list is missing
+    public static HashSet<string> Wild(string file)
+    {
+        var l = File.Exists(file) ? File.ReadLines(file).Select(x => x.Split('\t')).Where(c => c[0] == "wild").Select(c => c[1]).ToHashSet(StringComparer.OrdinalIgnoreCase) : [];
+        return l.Count < 100 ? null : l;
+    }
+
     static PalGender? Gender(string s) => s switch { "0" => null, "1" => PalGender.MALE, "2" => PalGender.FEMALE, _ => throw new Exception("unknown gender " + s) };
 
     // every difference with the pairs that come with PalCalc, for a look after a game update

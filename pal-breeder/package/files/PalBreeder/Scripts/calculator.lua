@@ -38,6 +38,10 @@ local function color(c) return { R = c[1], G = c[2], B = c[3], A = c[4] or 1 } e
 local function make(kind) local w = StaticConstructObject(StaticFindObject("/Script/UMG." .. kind), ui.tree); if not ok(w) then error("no " .. kind .. " made") end; return w end
 local function put(panel, w, x, y, wide, high, left) local at = panel:AddChildToCanvas(w); at:SetAnchors(CENTER); at:SetAlignment({ X = left and 0 or 0.5, Y = 0.5 }); at:SetPosition({ X = x, Y = y }); if wide then at:SetAutoSize(false); at:SetSize({ X = wide, Y = high }) else at:SetAutoSize(true) end; return w end
 local function box(panel, x, y, wide, high, c) local i = make("Image"); i:SetColorAndOpacity(color(c)); i:SetVisibility(3); return put(panel, i, x, y, wide, high) end
+-- The Golden Chikipi comes from no pair, only from a special mutation. Chance per egg = mutation chance x 0.6 x 5 of 265 candidates, and the mutated child's rank must be 140 or lower, which two parents of rank 250 or lower always give.
+-- The mutation chance is 1%, +2% from the cake (Cake04), +2% from DNA Modification. Numbers read from game 1.1; the rules are from PalCalc's research (docres/research/palworld-breeding).
+-- shortcut: the numbers are written here, not read each time; look again when a game update changes breeding
+local GOLDEN = "No pair makes the Golden Chikipi. It can only hatch from a mutated egg.\n\nWhere: put both parents in the Ancient Hatchery. The Breeding Farm cannot make it.\n\nParents: two of the strongest Pals, breeding rank 250 or lower, such as Jetragon, Frostallion, Necromus, Paladius or Lyleen.\n\nChance: about 1 in 8,800 eggs. With Extravagant Vegetable Cake and a Pal with DNA Modification at the base: about 1 in 1,800."
 local function text(panel, words, x, y, size, c, left, wide, high)
   local t = make("TextBlock"); t:SetFont({ FontObject = ui.font.FontObject, TypefaceFontName = ui.font.TypefaceFontName, Size = size }); t:SetColorAndOpacity({ SpecifiedColor = color(c), ColorUseRule = 0 })
   t:SetJustification(left and 0 or 1); t:SetText(FText(words)); t:SetVisibility(3); if wide then t:SetAutoWrapText(true) end; return put(panel, t, x, y, wide, high, left)
@@ -272,6 +276,23 @@ local function surgeryWords(t)   -- "A in place of B, C in place of D": the firs
   if #new == 1 then return "Surgery Table: " .. new[1], old[1] and "replaces " .. old[1] or "" end
   return "Surgery Table: " .. #new .. " passives", table.concat(new, ", ")
 end
+-- what pairings.lua wrote about the Pals: rank, males in %, whether they are in the wild, the slab of their raid
+local facts; local function fact(id)
+  if not facts then local l, wild = {}, 0; local f = io.open(dir .. "breeding/pairings.tsv", "r"); if not f then return {} end
+    local function at(x) x = x:lower(); if not l[x] then l[x] = {} end; return l[x] end
+    for s in f:lines() do local c = {}; for x in (s:gsub("\r", "") .. "\t"):gmatch("([^\t]*)\t") do c[#c + 1] = x end
+      if c[1] == "pal" then local p = at(c[2]); p.rank, p.male, p.never = tonumber(c[4]), tonumber(c[8]), c[6] == "1" elseif c[1] == "pair" then at(c[6]).pair = true elseif c[1] == "wild" then at(c[2]).wild = true; wild = wild + 1 elseif c[1] == "raid" then at(c[2]).raid = c[3] end end
+    f:close(); facts = l; if wild < 100 then for _, p in pairs(l) do p.wild = true end end end   -- without that part of the list nothing is said about it
+  return facts[id:lower()] or {}
+end
+local ONLY = {   -- neither wild nor from a raid; from the Palworld wiki (game 1.1)
+  WorldTreeDragon = "No pair makes Astralym. It hatches from the Astralym Egg, the reward of the side mission The End of the World.",
+  KingWhale = "No pair makes Panthalus. Catch it in its boss fight on the Deserted Islet; the Echoing Flute opens the way in." }
+local function noWay(p)   -- why there is no path
+  if p.id == "ChickenPal_Gold" then return GOLDEN end; if ONLY[p.id] then return ONLY[p.id] end; local f = fact(p.id); if f.wild or not f.rank then return "No way to breed this one from your Pals" end
+  if f.raid then return p.name .. " is not in the wild. Summon it with " .. f.raid .. " and beat it: it drops its egg" end
+  return p.name .. " is not in the game's list of wild Pals, and " .. (f.never and not f.pair and "no pair makes it" or "your Pals cannot breed it yet")
+end
 local function card(k)   -- the pop-up beside a Pal of the tree: everything needed to find it, or to get it
   if ui.carded == k then return end; ui.carded = k; ui.card:ClearChildren(); if not k then return end
   local n, items, high = k.n, {}, 8
@@ -290,7 +311,9 @@ local function card(k)   -- the pop-up beside a Pal of the tree: everything need
   if n.kind == "owned" then mine(n.at) elseif n.kind == "either" then line("Either one will do", 14, GREY); mine(n.at); add(8, function() end); mine(n.other)
   else
     if n.kind == "wild" then line("Catch a wild one", 14, { 0.5, 0.85, 0.45 }) elseif n.kind == "gone" then line("No longer in your Palbox", 14, ORANGE) elseif n.kind == "surgery" then line("At the surgery table, " .. gold(n.eggs), 14, GREY)
-    else line("Bred from " .. n.parents[1].name, 14, GREY); line("and " .. n.parents[2].name, 14, GREY); line("About " .. many(n.eggs or 1, "egg", "eggs"), 14, TEAL) end
+    else line("Bred from " .. n.parents[1].name, 14, GREY); line("and " .. n.parents[2].name, 14, GREY); line("About " .. many(n.eggs or 1, "egg", "eggs"), 14, TEAL)
+      local m = fact(n.id).male; if m and m ~= 50 then line("Male " .. m .. "%, female " .. 100 - m .. "%", 14, GREY) end; line("1 in 20 eggs is an Alpha", 14, GREY)   -- Combi_BossPalRate 0.05
+      local a, b = fact(n.parents[1].id).rank, fact(n.parents[2].id).rank; if a and b and a <= 250 and b <= 250 then line("Ancient Hatchery: a random Alpha in", 14, { 1, 0.72, 0.1 }); line("1 of 170 eggs, with bonuses 1 of 33", 14, { 1, 0.72, 0.1 }) end end   -- the special mutation, see GOLDEN
     if n.passives == "" then line("No passives needed", 14, GREY) else for words in (n.passives .. ", "):gmatch("(.-), ") do local new, old = words:match("^(.-) in place of (.+)$"); tile(new or words, byName[new or words]); if old then line("replaces " .. old, 13, GREY) end end end
   end
   high = high + 6; local x, top = k.x + k.s / 2 + 16, math.max(-370, math.min(k.y - (k.scroll and ok(k.scroll) and offset(k.scroll) or 0) - 40, 400 - high))
@@ -546,7 +569,7 @@ end
 local function draw()
   card(nil); ui.drawn:ClearChildren(); ui.light = nil; ui.nodes = {}; drawPaths(); local root = plan and plan.nodes[1]; present(ui.save, root ~= nil and not waiting); if root and not waiting then ui.save.words:SetText(FText(isSaved(plan) and "Saved" or "Save path")) end
   if waiting or not root then
-    text(ui.drawn, waiting and "Calculating" or note, 0, -20, 20, waiting and WHITE or GREY, false, 560, 60)
+    local long = not waiting and note == GOLDEN; text(ui.drawn, waiting and "Calculating" or note, 0, -20, long and 18 or 20, waiting and WHITE or GREY, false, 560, long and 320 or 60)
     if waiting then box(ui.drawn, 0, 20, 400, 2, { 0.35, 0.6, 0.68, 0.8 }); ui.light = box(ui.drawn, 0, 20, 70, 4, { 0.2, 0.85, 1, 1 }) end; return
   end
   drawTree(root, plans.note and 30); text(ui.drawn, "About " .. time(plan.minutes) .. " in all", 0, 372, 15, TEAL); if plans.note then local lost = missing(plan); text(ui.drawn, #lost > 0 and "No way to get " .. table.concat(lost, ", ") or plans.note, 0, 350, 14, ORANGE, false, 580, 22) end
@@ -576,7 +599,7 @@ function C.build(panel, tree, font)
   ui.save = rimButton(220, 375, 140, 28, "Save path", 14, function() savePath(); draw() end)
   local function layer(z) local c = make("CanvasPanel"); c:SetVisibility(4); local at = panel:AddChildToCanvas(c); at:SetAnchors({ Minimum = { X = 0, Y = 0 }, Maximum = { X = 1, Y = 1 } }); at:SetOffsets({ Left = 0, Top = 0, Right = 0, Bottom = 0 }); if z then at:SetZOrder(z) end; return c end
   ui.drawn = layer(); ui.card = layer(110); ui.pop = layer(120)
-  ui.tip = { edge = box(panel, 0, 0, 100, 30, { 0.35, 0.6, 0.68, 1 }), back = box(panel, 0, 0, 98, 28, { 0.01, 0.03, 0.04, 1 }), words = text(panel, "", 0, 0, 14, WHITE), no = text(panel, "", 0, 0, 12, GREY), mouse = picture(panel, 0, 0, 20), menu = text(panel, "Menu", 0, 0, 12, WHITE) }   -- made last, so it lies on top
+  ui.tip = { edge = box(panel, 0, 0, 100, 30, { 0.35, 0.6, 0.68, 1 }), back = box(panel, 0, 0, 98, 28, { 0.01, 0.03, 0.04, 1 }), words = text(panel, "", 0, 0, 14, WHITE), no = text(panel, "", 0, 0, 12, GREY), rank = text(panel, "", 0, 0, 12, GREY), mouse = picture(panel, 0, 0, 20), menu = text(panel, "Menu", 0, 0, 12, WHITE) }   -- made last, so it lies on top
   show(ui.tip.mouse, { icon = "/Game/Pal/Texture/UI/KeyGuide/mouse/T_MenuKeyGuide_MouseButtonRight.T_MenuKeyGuide_MouseButtonRight" })
   for _, w in pairs(ui.tip) do w:SetVisibility(1) end
   refresh(); draw(); say("calc: page made, " .. #pals .. " Pals, " .. #passives .. " passives")
@@ -606,7 +629,8 @@ local function watch(buttons, click)
 end
 local function tip(cell)   -- the name of the Pal under the mouse
   local pal = cell and cell.pal; if ui.tipped == pal then return end; ui.tipped = pal; local t = ui.tip
-  if pal then local wide = math.max((dex and not dex[pal.id:lower()] and 215 or 100) + (work and #work[2] * 7 + 20 or 0), #pal.name * 9 + 28); t.words:SetText(FText(pal.name)); t.no:SetText(FText((pal.no and "No. " .. pal.no or "No number") .. (work and ", " .. work[2] .. " " .. pal.work[work[1]] or "") .. (dex and not dex[pal.id:lower()] and ", not in your Palpedia" or ""))); t.edge.Slot:SetSize({ X = wide + 2, Y = 74 }); t.back.Slot:SetSize({ X = wide, Y = 72 }); for k, w in pairs(t) do w.Slot:SetPosition({ X = cell.x + (k == "mouse" and -22 or k == "menu" and 8 or 0), Y = cell.y - 72 + (k == "words" and -22 or k == "no" and -1 or (k == "mouse" or k == "menu") and 21 or 0) }) end end
+  if pal then local wide = math.max((dex and not dex[pal.id:lower()] and 215 or 130) + (work and #work[2] * 7 + 20 or 0), #pal.name * 9 + 28); t.words:SetText(FText(pal.name)); t.no:SetText(FText((pal.no and "No. " .. pal.no or "No number") .. (work and ", " .. work[2] .. " " .. pal.work[work[1]] or "") .. (dex and not dex[pal.id:lower()] and ", not in your Palpedia" or ""))); local rank = fact(pal.id).rank; t.rank:SetText(FText(rank and "Breeding rank " .. rank or "")); local high = rank and 92 or 72; local up = 36 - high / 2   -- the bottom edge stays above the Pal
+    t.edge.Slot:SetSize({ X = wide + 2, Y = high + 2 }); t.back.Slot:SetSize({ X = wide, Y = high }); for k, w in pairs(t) do w.Slot:SetPosition({ X = cell.x + (k == "mouse" and -22 or k == "menu" and 8 or 0), Y = cell.y - 72 + up + (k == "words" and 14 - high / 2 or k == "no" and 35 - high / 2 or k == "rank" and 54 - high / 2 or (k == "mouse" or k == "menu") and high / 2 - 15 or 0) }) end end
   for _, w in pairs(t) do w:SetVisibility(pal and 3 or 1) end
 end
 local function lightSlots(hit)   -- an empty slot turns blue under the mouse and while its list is open
@@ -678,7 +702,7 @@ function C.tick(open, tabs, others, savedOpen)   -- ten times a second while the
       if f then waiting = nil; local got = read(f); say("calc: answer with " .. #got.plans .. " paths, pairings from " .. tostring(got.from) .. " " .. tostring(got.error or ""))
         if waitingFor then local s = waitingFor; waitingFor = nil; answered(s, got); if savedUi then savedUi.fresh = nil; savedUi.wait = 0 end; if ui then draw() end
         else
-        if got.error then note = "That did not work: " .. got.error elseif #got.plans == 0 then note = want.pal == "ChickenPal_Gold" and "The Golden Chikipi is not in the wild, and no breeding pair for it is known" or "No way to breed this one from your Pals" end
+        if got.error then note = "That did not work: " .. got.error elseif #got.plans == 0 then note = noWay(byId[want.pal] or { id = want.pal, name = "This Pal" }) end
         plans = not got.error and #got.plans > 0 and got.plans or nil; if plans then plans.note = got.note end; plan = plans and plans[1]; readOwned(); if ui then draw() end end
       elseif waiting > 2000 then waiting = nil; if waitingFor then waitingFor.said = "The calculator did not answer"; waitingFor = nil; if savedUi then savedUi.fresh = nil; savedUi.wait = 0 end else note = "The calculator did not answer" end; if ui then draw() end end end
   end

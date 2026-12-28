@@ -72,8 +72,9 @@ void Solve()
     PalBreedingDB breeding; string from;
     try { breeding = Pairings.FromGame(db, PairFile()); from = "game"; }
     catch (Exception e) { breeding = PalBreedingDB.LoadEmbedded(db); from = "PalCalc, " + Clean(e.Message); }
+    var wilds = Pairings.Wild(PairFile()); bool InWild(Pal p) => wilds == null || wilds.Contains(p.InternalName);   // nobody can catch a raid boss
     BreedingSolverSettings Settings(int wild, string without) => new(gameSettings: new GameSettings(), db: db, breedingDB: breeding, resultPruning: ResultPruningPolicy.Default,
-        ownedPals: owned.Where(p => p.Pal.InternalName != without).ToList(), maxBreedingSteps: 20, maxSolverIterations: 20, maxWildPals: wild, allowedWildPals: db.Pals.Where(p => p.InternalName is not ("PlantSlime_Flower" or "ChickenPal_Gold") && p.InternalName != without).ToList(), bannedBredPals: [],
+        ownedPals: owned.Where(p => p.Pal.InternalName != without).ToList(), maxBreedingSteps: 20, maxSolverIterations: 20, maxWildPals: wild, allowedWildPals: db.Pals.Where(p => p.InternalName is not ("PlantSlime_Flower" or "ChickenPal_Gold") && InWild(p) && p.InternalName != without).ToList(), bannedBredPals: [],
         maxBredIrrelevantPassives: 1, maxInputIrrelevantPassives: Clutter, maxEffort: TimeSpan.FromDays(7), maxThreads: Math.Max(1, Environment.ProcessorCount / 2),   // half the processor: the game is running
         maxSurgeryCost: surgery.Count > 0 ? 1_000_000 : 0, allowedSurgeryPassives: surgery, skipSurgeryPassivesDuringSearch: surgery.Count == 0, useGenderReversers: false, specialCakePolicy: SpecialCakePolicy.AttackInheritanceOnly, trainPals: false);
     using var limit = new CancellationTokenSource(TimeSpan.FromMinutes(3));
@@ -106,14 +107,15 @@ void Solve()
         Run(1, null);
         if (all.Any(r => r is not BredPalReference)) all.RemoveAll(r => r is BredPalReference && !Shape(r).Contains("own "));   // no use in breeding two wild ones when one is what was asked for
     }
-    if (all.Count == 0 && target.InternalName != "ChickenPal_Gold") Catch();   // the golden Chikipi has no place in the wild
+    bool canCatch = target.InternalName != "ChickenPal_Gold" && InWild(target);   // the golden Chikipi has no place in the wild
+    if (all.Count == 0 && canCatch) Catch();
     // then without the passives that nothing here can bring, and at last without any
     bool Gettable(PassiveSkill p) => surgery.Contains(p) || owned.Take(ownCount).Any(o => o.PassiveSkills.Any(x => x.InternalName == p.InternalName)) || db.Pals.Any(x => x.GuaranteedPassivesInternalIds.Contains(p.InternalName));
     foreach (var keep in new[] { wanted.Where(Gettable).ToList(), [] })
     {
         if (all.Count > 0 || keep.Count == wanted.Count) continue;
         wanted.Clear(); wanted.AddRange(keep); note = "Some of the passives cannot be had"; catching = false; owned.RemoveRange(ownCount, owned.Count - ownCount);
-        Run(1, null); if (all.Count == 0 && target.InternalName != "ChickenPal_Gold") Catch();
+        Run(1, null); if (all.Count == 0 && canCatch) Catch();
     }
     if (Environment.GetEnvironmentVariable("BREEDING_TIMES") != null) Console.WriteLine($"{clock.ElapsedMilliseconds} ms, {tried.Count} more runs: {string.Join(' ', tried)}");
     var plans = Best(); var seen = plans.Select(Exact).ToHashSet();
