@@ -14,10 +14,12 @@
 /pal-breeder/test/*
 !/pal-breeder/test/run.js
 !/pal-breeder/test/palpedia.js
+!/pal-breeder/test/pairings.js
 !/pal-breeder/test/answer-example.tsv
 /palcalc-helper/*
 !/palcalc-helper/BreedingHelper.csproj
 !/palcalc-helper/Program.cs
+!/palcalc-helper/Pairings.cs
 !/palcalc-helper/PalCalc-LICENSE.txt
 !/palcalc-helper/make-pals.js
 !/palcalc-helper/starter.il

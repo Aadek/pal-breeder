@@ -226,7 +226,7 @@ local function read(f)   -- each "plan" line starts a path, its nodes follow
   local got = { plans = {} }
   for l in f:lines() do
     local c = cells(l); local p = got.plans[#got.plans]
-    if c[1] == "error" then got.error = c[2] elseif c[1] == "note" then got.note = c[2] elseif c[1] == "none" then got.none = true elseif c[1] == "plan" then got.plans[#got.plans + 1] = { minutes = tonumber(c[2]), nodes = {} }
+    if c[1] == "error" then got.error = c[2] elseif c[1] == "note" then got.note = c[2] elseif c[1] == "pairings" then got.from = c[2] elseif c[1] == "none" then got.none = true elseif c[1] == "plan" then got.plans[#got.plans + 1] = { minutes = tonumber(c[2]), nodes = {} }
     elseif c[1] == "node" and p then local n = { child = tonumber(c[3]), kind = c[4], id = c[5], name = c[6], gender = c[7], at = c[8], passives = c[9], eggs = tonumber(c[10]), nick = c[11], other = c[12], parents = {} }
       p.nodes[tonumber(c[2])] = n; if n.child > 0 then local k = p.nodes[n.child]; k.parents[#k.parents + 1] = n end end
   end
@@ -675,7 +675,7 @@ end
 function C.tick(open, tabs, others, savedOpen)   -- ten times a second while the menu is open
   if waiting then waiting = waiting + 1
     if waiting % 3 == 0 then local f = io.open(dir .. "breeding/answer.tsv", "r")
-      if f then waiting = nil; local got = read(f); say("calc: answer with " .. #got.plans .. " paths " .. tostring(got.error or ""))
+      if f then waiting = nil; local got = read(f); say("calc: answer with " .. #got.plans .. " paths, pairings from " .. tostring(got.from) .. " " .. tostring(got.error or ""))
         if waitingFor then local s = waitingFor; waitingFor = nil; answered(s, got); if savedUi then savedUi.fresh = nil; savedUi.wait = 0 end; if ui then draw() end
         else
         if got.error then note = "That did not work: " .. got.error elseif #got.plans == 0 then note = want.pal == "ChickenPal_Gold" and "The Golden Chikipi is not in the wild, and no breeding pair for it is known" or "No way to breed this one from your Pals" end

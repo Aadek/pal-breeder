@@ -431,8 +431,8 @@ local PALCALC, COPY_X = "https://github.com/tylercamp/palcalc", 235   -- a link 
 local LINKS = { { PALCALC, 78 } }; for i, u in ipairs(PAGES) do LINKS[#LINKS + 1] = { u, -166 + i * 36 } end
 local SUBS = {   -- the sub tabs of the Breeding page: { words, size, height, shade }
   { "Calculator", {} }, { "Saved Paths", {} },
-  { "About", { { "Pal Breeder", 36, -220, 1 }, { "Made by Aadek", 22, -170, 0.8 },
-    { "Breeding calculator: PalCalc", 28, 0, 1 }, { "Made by Tyler Camp", 22, 42, 0.8 },
+  { "About", { { "Pal Breeder", 36, -220, 1 }, { "Made by Aadek", 22, -170, 0.8 }, { "Copyright 2026, Aadek (Tyler Lane). Released under the MIT License.", 16, -94, 0.5 },
+    { "Inspired by and built on PalCalc", 28, 0, 1 }, { "PalCalc and its breeding solver are made by Tyler Camp", 22, 42, 0.8 },
     { "Copyright 2024, Tyler Camp. Used under the MIT License.", 16, 114, 0.5 } } },
 }
 for _, l in ipairs(LINKS) do local rows = SUBS[3][2]; rows[#rows + 1] = { (l[1]:gsub("^https://w*%.?", "")), 20, l[2], 0.6 } end
@@ -580,6 +580,7 @@ local function breeding()
 end
 local spent, ticks, costs = 0, 0, {}
 local function part(what, since) local c, d = costs[what] or { 0, 0 }, os.clock() - since; costs[what] = c; c[1] = c[1] + d; c[2] = math.max(c[2], d) end
+local has, pairings = pcall(require, "pairings"); if not has then say("pairings: not loaded: " .. tostring(pairings)); pairings = nil end   -- the breeding pairs, from the game
 local found, search = pcall(require, "palpedia"); if not found then say("search: not loaded: " .. tostring(search)); search = nil end   -- items in the Palpedia's search bar
 local function tick()
   local begin = os.clock(); local t = begin; local good, e = pcall(function() holdG(); look() end); part("Palbox", t); t = os.clock()
@@ -587,6 +588,7 @@ local function tick()
   if not tab.failed then local fine, why = pcall(breeding); if not fine then   -- starts clean at the next menu; three failures in a row and it is left alone
     tab.fails = (tab.fails or 0) + 1; tab.failed = tab.fails >= 3; say("tab: failed " .. tab.fails .. " of 3: " .. tostring(why)); local h = tab.hid; if h and ok(h.w) then h.w:SetVisibility(h.vis) end; letMenuGo() end end
   part("menu", t); t = os.clock(); if lineFailed ~= "row" and not try("row", showLine) then line = nil end   -- one failure and it is left alone
+  if pairings then pairings.tick(DATA:gsub("data/$", "") .. "breeding/pairings.tsv") end
   part("G line", t); t = os.clock(); if search then search.tick(tab.menu ~= nil and showing(tab.menu) and tab.menu.CurrentTabType == PALPEDIA) end
   part("Palpedia", t); spent = spent + os.clock() - begin; ticks = ticks + 1; if ticks % 1200 == 0 then if ticks <= 6000 then say(string.format("cost: %.2f ms per look on average, %s", spent / 1200 * 1000, busy > 0 and "full speed" or "quiet")); local l = {}; for k, c in pairs(costs) do l[#l + 1] = string.format("%s %.2f (longest %.0f)", k, c[1] / 1.2, c[2] * 1000) end; say("cost: " .. table.concat(l, ", ")) end; spent = 0; costs = {} end   -- every 2 minutes, five times
 end

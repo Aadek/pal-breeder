@@ -75,6 +75,7 @@ You need the Steam version of Palworld on Windows and [UE4SS for Palworld](https
 | `.../Scripts/calculator.lua` | the calculator and Saved Paths pages |
 | `.../Scripts/palpedia.lua` | item search and drop amounts |
 | `.../Scripts/drops.lua` | reads drops and ranch items from the game's own tables, so they fit your game version |
+| `.../Scripts/pairings.lua` | reads which Pals make which Pal from the game's own tables, each time the game starts |
 | `.../breeding/pals.txt` | Pals, passives and work skills |
 | `palcalc-helper/` | a small program without a window that runs PalCalc's solver; the mod starts it and reads its answer from a file |
 | `pal-breeder/build.ps1` | makes the zip for players |
@@ -93,7 +94,7 @@ npm test
 powershell -ExecutionPolicy Bypass -File build.ps1
 ```
 
-After a game update, make the list of Pals again with `palcalc-helper/make-pals.js`; it says at the top how it is used. Drops need nothing: the mod reads them from the game.
+After a game update, make the list of Pals again with `palcalc-helper/make-pals.js`; it says at the top how it is used. Drops and breeding pairs need nothing: the mod reads them from the game.
 
 ## Made with AI
 
@@ -101,6 +102,6 @@ Most of the code and the texts were written by Claude (Anthropic). A human, the 
 
 ## Thanks
 
-The breeding math is [PalCalc](https://github.com/tylercamp/palcalc) by Tyler Camp. The mod loader is [UE4SS](https://github.com/Okaetsu/RE-UE4SS). Drops and ranch items are read from your own game. See [THIRD-PARTY.md](THIRD-PARTY.md).
+Pal Breeder is inspired by and built on [PalCalc](https://github.com/tylercamp/palcalc) by Tyler Camp: its solver finds the paths. The mod loader is [UE4SS](https://github.com/Okaetsu/RE-UE4SS). Breeding pairs, drops and ranch items are read from your own game. See [THIRD-PARTY.md](THIRD-PARTY.md).
 
 Made by Aadek. MIT licence: use it, change it, share it.

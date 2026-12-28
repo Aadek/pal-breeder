@@ -1,6 +1,8 @@
 // Runs PalCalc's breeding solver without a window, for the Breeding tab in the game. PalCalc: MIT, Copyright 2024 Tyler Camp (palcalc/LICENSE).
 // BreedingHelper list  <out>                                        all Pals and passives, for the picker
 // BreedingHelper solve <pals.tsv> <out> <Pal> <any|male|female> [passive,passive...] [passives the surgery table can add] [nowild]   // "nowild": paths without a wild Pal come first
+// BreedingHelper compare <out>                                     the game's pairs against the ones that come with PalCalc
+// The pairs come from pairings.tsv next to the program, which the mod reads from the game; without a good one the pairs that come with PalCalc are used.
 using PalCalc.Model;
 using PalCalc.Solver;
 using PalCalc.Solver.PalReference;
@@ -13,13 +15,15 @@ var output = args.Length > 2 && args[0] == "solve" ? args[2] : args.Length > 1 ?
 if (output == null) return 2;
 var lines = new List<string>();
 int code = 0;
-try { if (args[0] == "list") List(); else Solve(); }
+try { if (args[0] == "list") List(); else if (args[0] == "compare") { var db = PalDB.LoadEmbedded(); lines.AddRange(Pairings.Compare(Pairings.FromGame(db, PairFile()), PalBreedingDB.LoadEmbedded(db))); } else Solve(); }
 catch (Exception e) { lines = ["error\t" + Clean(e.Message)]; code = 1; }
 File.WriteAllLines(output + ".part", lines);   // renamed when complete, so the game never reads half a file
 File.Move(output + ".part", output, true);
 return code;
 
 static string Clean(string s) => (s ?? "").Replace('\t', ' ').Replace('\r', ' ').Replace('\n', ' ');
+
+static string PairFile() => Path.Combine(AppContext.BaseDirectory, "pairings.tsv");
 
 void List()
 {
@@ -65,7 +69,10 @@ void Solve()
             .GroupBy(p => (p.Pal.InternalName, p.Gender, string.Join(",", bredOnly.Where(w => p.PassiveSkills.Any(x => x.InternalName == w.InternalName)).Select(w => w.InternalName))))
             .Select(g => g.OrderByDescending(p => p.IV_HP + p.IV_Attack + p.IV_Defense).ThenByDescending(p => p.PassiveSkills.Intersect(wanted).Count()).First()).ToList();
     }
-    BreedingSolverSettings Settings(int wild, string without) => new(gameSettings: new GameSettings(), db: db, breedingDB: PalBreedingDB.LoadEmbedded(db), resultPruning: ResultPruningPolicy.Default,
+    PalBreedingDB breeding; string from;
+    try { breeding = Pairings.FromGame(db, PairFile()); from = "game"; }
+    catch (Exception e) { breeding = PalBreedingDB.LoadEmbedded(db); from = "PalCalc, " + Clean(e.Message); }
+    BreedingSolverSettings Settings(int wild, string without) => new(gameSettings: new GameSettings(), db: db, breedingDB: breeding, resultPruning: ResultPruningPolicy.Default,
         ownedPals: owned.Where(p => p.Pal.InternalName != without).ToList(), maxBreedingSteps: 20, maxSolverIterations: 20, maxWildPals: wild, allowedWildPals: db.Pals.Where(p => p.InternalName is not ("PlantSlime_Flower" or "ChickenPal_Gold") && p.InternalName != without).ToList(), bannedBredPals: [],
         maxBredIrrelevantPassives: 1, maxInputIrrelevantPassives: Clutter, maxEffort: TimeSpan.FromDays(7), maxThreads: Math.Max(1, Environment.ProcessorCount / 2),   // half the processor: the game is running
         maxSurgeryCost: surgery.Count > 0 ? 1_000_000 : 0, allowedSurgeryPassives: surgery, skipSurgeryPassivesDuringSearch: surgery.Count == 0, useGenderReversers: false, specialCakePolicy: SpecialCakePolicy.AttackInheritanceOnly, trainPals: false);
@@ -111,7 +118,7 @@ void Solve()
     if (Environment.GetEnvironmentVariable("BREEDING_TIMES") != null) Console.WriteLine($"{clock.ElapsedMilliseconds} ms, {tried.Count} more runs: {string.Join(' ', tried)}");
     var plans = Best(); var seen = plans.Select(Exact).ToHashSet();
     plans = Ranked(plans.Concat(all.OrderBy(r => r.BreedingEffort).Where(r => seen.Add(Exact(r))).Take(Most - plans.Count)).ToList()).ToList();
-    lines.Add($"pals\t{recorded}\t{skipped}"); if (note != null) lines.Add("note\t" + note);
+    lines.Add($"pals\t{recorded}\t{skipped}"); lines.Add("pairings\t" + from); if (note != null) lines.Add("note\t" + note);
     if (plans.Count == 0) { lines.Add("none"); return; }
     foreach (var plan in plans) { lines.Add($"plan\t{(int)(plan.BreedingEffort + Caught(plan) * db.BreedingMechanics.TimeToCatch(target)).TotalMinutes}\t{all.Count}"); Node(plan, 0, 0); }
 }

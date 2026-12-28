@@ -1,7 +1,7 @@
 Pal Breeder uses other people's work:
 
 PalCalc by Tyler Camp - https://github.com/tylercamp/palcalc
-  The breeding solver and Pal data. MIT licence, see PalCalc-LICENSE.txt.
+  The inspiration for this mod, its breeding solver and Pal data. MIT licence, see PalCalc-LICENSE.txt.
 UE4SS for Palworld by Okaetsu and the UE4SS team - https://github.com/Okaetsu/RE-UE4SS
   Loads the mod. Not included here. MIT licence.
 .NET by Microsoft and contributors - https://github.com/dotnet/runtime

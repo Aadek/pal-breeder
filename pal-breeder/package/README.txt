@@ -17,5 +17,5 @@ Type an item in the search bar ("flame organ") to see which Pals drop it or make
 REMOVE
 Close Palworld and delete this PalBreeder folder. Your recorded Pals and saved paths are in its data folder; keep a copy if you want them later.
 
-Breeding calculations: PalCalc by Tyler Camp (github.com/tylercamp/palcalc, MIT licence). Drops and ranch items are read from your own game.
+Inspired by and built on PalCalc by Tyler Camp (github.com/tylercamp/palcalc, MIT licence), whose solver finds the paths. Breeding pairs, drops and ranch items are read from your own game.
 Also inside: Microsoft .NET and Newtonsoft.Json (MIT licence), Serilog (Apache 2.0 licence). The licence texts are in the licenses folder.
