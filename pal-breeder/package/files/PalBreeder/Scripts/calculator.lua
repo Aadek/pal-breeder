@@ -627,9 +627,15 @@ local function watch(buttons, click)
   if click and hit then hit.f(); return true, hit end
   return false, hit
 end
+local function wideOf(t, guess)   -- how wide the game draws this text; the guess when it cannot say
+  local good, x = pcall(function() t:ForceLayoutPrepass(); return t:GetDesiredSize().X end); return good and type(x) == "number" and x > 0 and x or guess
+end
 local function tip(cell)   -- the name of the Pal under the mouse
   local pal = cell and cell.pal; if ui.tipped == pal then return end; ui.tipped = pal; local t = ui.tip
-  if pal then local wide = math.max((dex and not dex[pal.id:lower()] and 215 or 130) + (work and #work[2] * 7 + 20 or 0), #pal.name * 9 + 28); t.words:SetText(FText(pal.name)); t.no:SetText(FText((pal.no and "No. " .. pal.no or "No number") .. (work and ", " .. work[2] .. " " .. pal.work[work[1]] or "") .. (dex and not dex[pal.id:lower()] and ", not in your Palpedia" or ""))); local rank = fact(pal.id).rank; t.rank:SetText(FText(rank and "Breeding rank " .. rank or "")); local high = rank and 92 or 72; local up = 36 - high / 2   -- the bottom edge stays above the Pal
+  if pal then t.words:SetText(FText(pal.name)); local no = (pal.no and "No. " .. pal.no or "No number") .. (work and ", " .. work[2] .. " " .. pal.work[work[1]] or "") .. (dex and not dex[pal.id:lower()] and ", not in your Palpedia" or ""); t.no:SetText(FText(no))
+    local rank = fact(pal.id).rank; local ranks = rank and "Breeding rank " .. rank or ""; t.rank:SetText(FText(ranks)); for _, w in pairs(t) do w:SetVisibility(3) end
+    local wide = math.max(wideOf(t.words, #pal.name * 9), wideOf(t.no, #no * 7), wideOf(t.rank, #ranks * 7), 74) + 28   -- always 14 on each side of the longest line; 74: the mouse and "Menu"
+    local high = rank and 92 or 72; local up = 36 - high / 2   -- the bottom edge stays above the Pal
     t.edge.Slot:SetSize({ X = wide + 2, Y = high + 2 }); t.back.Slot:SetSize({ X = wide, Y = high }); for k, w in pairs(t) do w.Slot:SetPosition({ X = cell.x + (k == "mouse" and -22 or k == "menu" and 8 or 0), Y = cell.y - 72 + up + (k == "words" and 14 - high / 2 or k == "no" and 35 - high / 2 or k == "rank" and 54 - high / 2 or (k == "mouse" or k == "menu") and high / 2 - 15 or 0) }) end end
   for _, w in pairs(t) do w:SetVisibility(pal and 3 or 1) end
 end
